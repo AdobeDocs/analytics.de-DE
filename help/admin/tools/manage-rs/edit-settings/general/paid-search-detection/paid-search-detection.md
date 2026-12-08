@@ -1,5 +1,5 @@
 ---
-description: Die Paid-Search-Erkennung unterscheidet in den Berichten zu Suchmaschinen und Suchbegriffen zwischen Paid Searches und organischen Suchvorgängen.
+description: Die Paid-Search-Erkennung unterscheidet in den Berichten zu Suchmaschinen und Suchbegriffen zwischen Paid Search und natürlicher Suche.
 title: Paid-Search-Erkennung
 feature: Admin Tools
 exl-id: 6b513ad2-f955-4a34-92f8-57a141e44801
@@ -25,11 +25,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 187
+source-wordcount: '187'
 ht-degree: 91%
-
 ---
-
 # Paid-Search-Erkennung
 
 Die [!UICONTROL Paid-Search-Erkennung] unterscheidet in den Berichten zu [!UICONTROL Suchmaschinen] und [!UICONTROL Suchbegriffen] zwischen Paid Searches und organischen Suchvorgängen. Sie können die Suchmaschinen angeben, in denen Sie kostenpflichtige Werbung verwenden, und eine Zeichenfolge in der URL eines Besuchs bei einer kostenpflichtigen Werbung spezifizieren.
@@ -41,4 +39,4 @@ In der folgenden Tabelle werden die Felder und Optionen beschrieben, die Sie zur
 | Option | Beschreibung |
 | --- | --- |
 | [!UICONTROL Suchmaschine] | Wählen Sie eine Suchmaschine aus der Dropdown-Liste. Sie geben die Engine an, wenn Sie für verschiedene Suchmaschinen unterschiedliche Abfragezeichenfolgen-Parameter verwenden. Normalerweise reicht der Wert `Any`. |
-| [!UICONTROL Abfragezeichenfolge] | Gibt eine Zeichenfolge für eine Übereinstimmung (unter Berücksichtigung der Groß- und Kleinschreibung) mit einem beliebigen Teil des Abfragezeichenfolgenparameters an, d. h. dem Teil der URL nach dem „?“. <br>**Hinweis**: Bei der [!UICONTROL Paid-Search-Erkennung] wird zwischen Groß- und Kleinschreibung unterschieden. Beispielsweise zeigt eine Regel, die „PID“ als Abfragezeichenfolgenparameter angibt, „pid“ nicht in Berichten an. Wenn Ihre Organisation gemischte Groß- und Kleinschreibung verwendet, geben Sie die exakten Werte als separate Regeln ein, damit alle gewünschten Abfragezeichenfolgenparameter erfasst werden. |
+| [!UICONTROL Abfragezeichenfolge] | Gibt eine Zeichenfolge für eine Übereinstimmung (unter Berücksichtigung der Groß- und Kleinschreibung) mit einem beliebigen Teil des Abfragezeichenfolgenparameters an, d. h. dem Teil der URL nach dem „?“. <br>**Hinweis**: Bei der [!UICONTROL Paid-Search-Erkennung] wird zwischen Groß- und Kleinschreibung unterschieden. Beispielsweise stimmt eine Regel, die „PID“ als Abfragezeichenfolge-Parameter angibt, nicht mit „pid“ überein. Wenn Ihre Organisation gemischte Groß- und Kleinschreibung verwendet, geben Sie die exakten Werte als separate Regeln ein, damit alle gewünschten Abfragezeichenfolgenparameter erfasst werden. |
