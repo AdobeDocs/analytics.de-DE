@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Data quality
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
+source-git-commit: 49d506c48f136a15587f0576edf7bd4032034722
 workflow-type: tm+mt
-source-wordcount: '778'
-ht-degree: 48%
+source-wordcount: '1083'
+ht-degree: 35%
 ---
 # Entfernen von Bots in Adobe Analytics
 
@@ -48,7 +48,23 @@ Sowohl Standard- als auch benutzerdefinierte Bot-Filtermethoden werden in **[!UI
 | Standard-IAB-Bot-Regeln | Wenn Sie **[!UICONTROL IAB Bot-Filterungsregeln aktivieren]** auswählen, wird die Liste „International Spiders &amp; Bots List“ von [IAB](https://www.iab.com/) (International Advertising Bureau) verwendet, um Bot-Traffic zu entfernen. Die meisten Kunden wählen mindestens diese Option aus. |
 | Benutzerdefinierte Bot-Regeln | Sie können benutzerdefinierte Bot-Regeln festlegen und hinzufügen, die auf Benutzeragenten, IP-Adressen oder IP-Bereichen basieren. |
 
-Weitere Informationen finden Sie unter [Grundlegendes zu und Konfigurieren von Bot-Regeln](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md).
+Weitere Informationen finden Sie unter [Grundlegendes zu und Konfiguration von Bot-Regeln](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md).
+
+## Verwenden der Edge Network-Bot-Bewertung {#edge-bot-score}
+
+Wenn Sie Daten über die Adobe Experience Platform Edge Network an Adobe Analytics senden, können Sie auch die [Datenstrom-Bot-Erkennung](https://experienceleague.adobe.com/de/docs/experience-platform/datastreams/bot-detection) verwenden. Die Datenstrom-Bot-Erkennung fügt jedem Ereignis einen Bot-Score von `0` bis `1` hinzu, wobei `0` bedeutet, dass das Ereignis nicht als Bot-Traffic betrachtet wird. Je nach Konfiguration Ihres Datenstroms kann die Bewertung Dezimalwerte enthalten, die widerspiegeln, wie sicher die Edge Network ist, dass ein Ereignis von einem Bot stammt.
+
+Über Edge Network gesendete Analytics-Daten durchlaufen beide Systeme: Die Datenstrom-Bot-Erkennung fügt den Bot-Score hinzu. Anschließend wendet Analytics die [Bot-Regeln Ihrer Report Suite an](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md). Analytics-Bot-Regeln verwenden nicht den Bot-Score. Daher entfernt der Score keine Daten aus eigenen Berichten. Da Analytics-Bot-Regeln bereits die Treffer entfernen, die sie übereinstimmen, ist der Bot-Wert am nützlichsten für Traffic, den diese Regeln nicht erfassen, z. B. Ereignisse, die durch die signalbasierte Erkennung oder durch Regeln zur Datenstrom-Bot-Erkennung gekennzeichnet sind. So verwenden Sie den Bot-Score in Ihren Berichten:
+
+1. Erstellen Sie eine [Verarbeitungsregel](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md), die die Kontextdatenvariable `a.x.botdetection.score` in eine eVar kopiert. Der Score kommt als diese Kontextdatenvariable, da `botDetection.score` keines der [XDM-Felder ist, die Analytics automatisch zuordnet](/help/implement/aep-edge/xdm-var-mapping.md).
+1. Legen Sie in den [Einstellungen](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md) von eVar **[!UICONTROL Expire After]** auf **[!UICONTROL Hit]** fest, sodass jede Bewertung nur für das Ereignis gilt, von dem sie stammt.
+1. [Erstellen Sie ein Segment](/help/components/segmentation/segmentation-workflow/seg-build.md), das die Bot-Score-Werte ausschließt, die Sie als Traffic von Bots betrachten. Wenden Sie das Segment auf Ihre Analysis Workspace-Projekte an oder verwenden Sie es in einer [Virtual Report Suite](/help/components/vrs/vrs-about.md), um diesen Traffic aus allen Berichten zu entfernen.
+
+>[!TIP]
+>
+>eVar-Werte sind Text, sodass Segmente die beiden Werte nicht numerisch vergleichen können. Verwenden Sie stattdessen Textoperatoren, z. B. **[!UICONTROL ist gleich]** `1` oder **[!UICONTROL beginnt mit]** `0.9`.
+
+Um auch einen Bericht zum Namen des Bots oder der Regel zu erstellen, der bzw. die übereinstimmt, ordnen Sie `a.x.botdetection.name` einer zweiten eVar zu.
 
 ## Verwenden einer Kombination aus Adobe-Tools
 
@@ -56,7 +72,7 @@ Da Bots sich schnell wandeln, bietet Adobe außerdem mehrere leistungsstarke Fun
 
 ### Schritt 1: ECID Ihrer Besucher in eine neue deklarierte ID übertragen {#step-1-pass-your-visitors-experience-cloud-id-into-a-new-declared-id}
 
-Erstellen Sie zunächst eine neue deklarierte ID im [People Core Service](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=de). Übertragen Sie die ECID Ihres Besuchers in diese neue deklarierte ID. Mit (Tags [&#x200B; Adobe Experience Platform) ist dies schnell und einfach &#x200B;](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=de). Verwenden wir den Namen „ECID“ für die deklarierte ID.
+Erstellen Sie zunächst eine neue deklarierte ID im [People Core Service](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=de). Übertragen Sie die ECID Ihres Besuchers in diese neue deklarierte ID. Mit [Tags in Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=de) ist dies schnell und einfach möglich. Verwenden wir den Namen „ECID“ für die deklarierte ID.
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-cust-attr-setup.png)
 
@@ -64,7 +80,7 @@ So kann diese ID über ein Datenelement erfasst werden. Achten Sie darauf, Ihre 
 
 `return Visitor.getInstance("REPLACE_WITH_YOUR_ECORG_ID@AdobeOrg").getExperienceCloudVisitorID();`
 
-Nachdem dieses Datenelement eingerichtet wurde, befolgen Sie [diese Anweisungen](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=de) um mithilfe von Tags in Adobe Experience Platform deklarierte IDs in das ECID-Tool zu übertragen.
+Nachdem dieses Datenelement eingerichtet wurde, befolgen Sie [diese Anweisungen](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/id-service/overview.html?lang=de), um mithilfe von Tags in Adobe Experience Platform deklarierte IDs in das ECID-Tool zu übertragen.
 
 ### Schritt 2: Segmentierung verwenden, um Bots zu identifizieren
 
@@ -78,7 +94,7 @@ Nachdem Sie die Bots mithilfe von Segmenten identifiziert haben, besteht der nä
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-dwh-3.png)
 
-Denken Sie daran, [!UICONTROL Experience Cloud-Besucher-ID] als Dimension zu verwenden und das Bots-Segment anzuwenden.
+Denken Sie daran, die [!UICONTROL Experience Cloud-Besucher-ID] als Dimension zu verwenden und das Bots-Segment anzuwenden.
 
 ### Schritt 4: Diese Liste als Kundenattribut an Adobe zurückgeben
 
@@ -87,7 +103,7 @@ Sobald der Data Warehouse-Bericht eintrifft, verfügen Sie über eine Liste der 
 * **ECID**: Stellen Sie sicher, dass diese Spaltenüberschrift mit dem Namen übereinstimmt, den Sie für die neue deklarierte ID oben angegeben haben.
 * **Bot Flag**: Fügen Sie „Bot Flag“ als Schema-Dimension für Kundenattribute hinzu.
 
-Verwenden Sie diese CSV-Datei als Kundenattribut-Importdatei und abonnieren Sie dann Ihre Report Suite(s) für das Kundenattribut, wie in diesem [&#x200B; beschrieben](https://blog.adobe.com/en/publish/2016/10/20/link-digital-behavior-customers).
+Verwenden Sie diese CSV-Datei als Kundenattribut-Importdatei und abonnieren Sie dann Ihre Report Suite(s) für das Kundenattribut, wie in diesem [Blogpost](https://blog.adobe.com/en/publish/2016/10/20/link-digital-behavior-customers) beschrieben.
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-csv-4.png)
 
@@ -99,7 +115,7 @@ Nachdem Ihr Datensatz verarbeitet und in Analysis Workspace integriert wurde, er
 
 ### Schritt 6: Dieses Segment als Virtual Report Suite-Filter verwenden
 
-Erstellen Sie abschließend eine [Virtual Report Suite](/help/components/vrs/vrs-about.md) die dieses Segment verwendet, um die identifizierten Bots herauszufiltern:
+Erstellen Sie abschließend eine [Virtual Report Suite](/help/components/vrs/vrs-about.md), die dieses Segment verwendet, um die identifizierten Bots herauszufiltern:
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-vrs.png)
 
@@ -111,7 +127,7 @@ Legen Sie mindestens eine monatliche Erinnerung fest, um neue Bots zu identifizi
 
 >[!MORELIKETHIS]
 >
->* [Bessere Bot-Blockierung (Teil 1): Die Grundlagen](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-1-the-basics/ba-p/715839?profile.language=de)
->* [Better Bot Blocking (Teil 2): Identifizieren von Bots und Nutzung von CIDR](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-2-identifying-bots-and-leveraging-cidr/ba-p/722132?profile.language=de)
->* [Bessere Bot-Blockierung (Teil 3): Der Trefferregler](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-3-the-hit-governor/ba-p/727051?profile.language=de)
+>* [Bessere Bot-Blockierung (Teil 1): Die Grundlagen](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-1-the-basics/ba-p/715839)
+>* [Bessere Bot-Blockierung (Teil 2): Identifizieren von Bots und Nutzen von CIDR](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-2-identifying-bots-and-leveraging-cidr/ba-p/722132)
+>* [Bessere Bot-Blockierung (Teil 3): Der Trefferregler](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-3-the-hit-governor/ba-p/727051)
 
