@@ -317,13 +317,13 @@ Sie können die Komponenten im Ablagebereich wie folgt verwalten:
 
 >[!BEGINSHADEBOX]
 
-Ein Demovideo finden Sie unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Verwenden von Filtern in Analysis Workspace](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"}.
+Ein Demovideo finden Sie unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Verwenden von Filtern in Analysis Workspace](https://experienceleague.adobe.com/de/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"}.
 
 >[!ENDSHADEBOX]
 
 >[!BEGINSHADEBOX]
 
-Ein Demo-Video finden Sie unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Dynamische Dropdown-Menüs](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"}.
+Ein Demo-Video finden Sie unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Dynamische Dropdown-Menüs](https://experienceleague.adobe.com/de/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"}.
 
 {{videocja}}
 
