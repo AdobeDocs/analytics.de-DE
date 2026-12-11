@@ -55,7 +55,7 @@ Das Echtzeit-Reporting zeigt den Traffic auf Web-Seiten an und ordnet Seitenansi
 
 1. Wählen Sie links auf der Seite unter **[!UICONTROL Vorlagen]** [!UICONTROL **Adobe-Vorlagen**] aus.
 
-1. Wählen Sie [!UICONTROL **Interaktion**] > **[!UICONTROL Echtzeit]** aus.
+1. Select [!UICONTROL **Interaktion**] > **[!UICONTROL in Echtzeit]**.
 
 ## Grundlegendes zum Echtzeit-Reporting
 

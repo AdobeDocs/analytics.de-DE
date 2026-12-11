@@ -32,7 +32,7 @@ ht-degree: 99%
     + [Erstellen von Projekten](analysis-workspace/build-workspace-project/create-projects.md)
     + [Öffnen von Projekten](analysis-workspace/build-workspace-project/open-projects.md)
     + [Speichern von Projekten](analysis-workspace/build-workspace-project/save-projects.md)
-    + {hide-from-toc}[Verwenden von zwischengespeicherten Ergebnissen](analysis-workspace/build-workspace-project/cached-results.md)
+    + {hide-from-toc}[Zwischengespeicherte Ergebnisse verwenden](analysis-workspace/build-workspace-project/cached-results.md)
     + [Inhaltsverzeichnis](/help/analyze/analysis-workspace/build-workspace-project/project-table-of-contents.md)
     + Ordner in Workspace {#workspace-folders}
       + [Überblick](analysis-workspace/build-workspace-project/workspace-folders/about-folders.md)

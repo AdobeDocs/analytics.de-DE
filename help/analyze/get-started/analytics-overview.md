@@ -44,14 +44,12 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 471
+source-wordcount: '471'
 ht-degree: 100%
-
 ---
-
 # Übersicht zu Adobe Analytics
 
-Mit Adobe Analytics können Unternehmen Daten erfassen und aus jeder digitalen Kundeninteraktion relevante Erkenntnisse gewinnen. Mit detaillierten Analysen, vielseitigem Reporting und prädiktiver Intelligenz erhalten Unternehmen die aufschlussreiche Grundlage, die sie zum Aufbau besserer Erlebnisse für ihre Kundinnen und Kunden benötigen.
+Mit Adobe Analytics können Unternehmen Daten erfassen und aus jeder digitalen Kundeninteraktion relevante Erkenntnisse gewinnen. Mit detaillierten Analysen, vielseitigem Reporting und Predictive Intelligence erhalten Unternehmen die aufschlussreiche Grundlage, die sie zum Aufbau besserer Erlebnisse für ihre Kunden und Kundinnen benötigen.
 
 ## Erste Schritte mit Adobe Analytics
 
@@ -60,7 +58,7 @@ Verwenden Sie die folgenden Ressourcen, um die Grundlagen von Adobe Analytics ke
 
 | Dokumentationsressource | Funktion |
 |---------|----------|
-| [Erste Schritte (nach Rolle)](/help/analyze/get-started/get-started-by-role.md) | Enthält detaillierte Informationen zu den wichtigsten Funktionen und Aufgaben, die Sie kennen müssen, unabhängig davon, ob Sie Admin, Analystin bzw. Analyst oder Entwicklungsperson sind. |
+| [Erste Schritte (nach Rolle)](/help/analyze/get-started/get-started-by-role.md) | Enthält detaillierte Informationen zu den wichtigsten Funktionen und Aufgaben, die Sie kennen müssen, unabhängig davon, ob Sie Administrator oder Administratorin, Analyst oder Analystin, Endbenutzer oder Endbenutzerin bzw. Entwickler oder Entwicklerin sind. |
 | [Grundlagen der Analytics-Oberfläche](/help/analyze/get-started/analytics-interface.md) | Umfasst die wichtigsten Bereiche der Analytics-Oberfläche. |
 | [Anwendungsbeispiele](/help/analyze/get-started/use-cases.md) | Darin werden einige der wichtigsten Möglichkeiten beschrieben, wie Adobe Analytics Unternehmen dabei unterstützt, wichtige Erkenntnisse zu gewinnen, damit sie ihren Kundinnen und Kunden besser dienen können. |
 | [Welches Adobe Analytics-Tool sollte ich verwenden?](/help/analyze/get-started/which-analytics-tool.md) | Enthält empfohlene Anwendungsfälle für jedes Adobe Analytics-Tool. |
@@ -95,4 +93,4 @@ Im Folgenden sehen Sie einige der Vorteile von Customer Journey Analytics gegen�
 
 * **Report Suite-übergreifende Daten**: Vorhandene Implementierungen aus mehreren Datensätzen können in Platform kombiniert werden.
 
-Weitere Informationen finden Sie unter [Customer Journey Analytics – Übersicht](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-overview/cja-overview.html?lang=de).
+Weitere Informationen finden Sie unter [Customer Journey Analytics – Übersicht](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-overview/cja-overview.html).

@@ -42,11 +42,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 2858
-ht-degree: 40%
-
+source-wordcount: '2861'
+ht-degree: 41%
 ---
-
 # Überblick über Panels
 
 Ein [!UICONTROL Panel] ist eine Sammlung von Tabellen und Visualisierungen. Sie können über das Symbol oben links in Arbeitsbereich oder über ein [leeres Bedienfeld](/help/analyze/analysis-workspace/c-panels/blank-panel.md) auf Bedienfelder zugreifen. Panels sind hilfreich, wenn Sie Ihre Projekte nach Zeiträumen, Report Suites oder Analysen ordnen möchten.
@@ -58,14 +56,14 @@ Die folgenden Bedienfeldtypen sind in Analysis Workspace für [!UICONTROL Adobe 
 | Name des Bedienfelds | Beschreibung |
 | --- | --- |
 | [Leeres Bedienfeld](/help/analyze/analysis-workspace/c-panels/blank-panel.md) | Wählen Sie zum Beginnen Ihrer Analyse aus den verfügbaren Bedienfeldern und Visualisierungen. |
-| [Attribution](attribution.md) | Vergleichen und visualisieren Sie im Handumdrehen eine beliebige Anzahl von Attributionsmodellen unter Verwendung verschiedener Dimensionen und Konversionskennzahlen. |
+| [Attribution](attribution.md) | Vergleichen und visualisieren Sie im Handumdrehen eine beliebige Anzahl von Attributionsmodellen mit beliebigen Dimensionen und Konversionsmetriken. |
 | [Analytics for Target](a4t-panel.md) | Analysieren Sie Target-Aktivitäten und Erlebnisse in Analysis Workspace. |
-| [Freiform](freeform-panel.md) | Führen Sie unbegrenzt Vergleiche und Aufschlüsselungen durch und fügen Sie dann Visualisierungen hinzu, um eine ausführliche Story mit den Daten zu erzählen. |
-| [Medien-Zielgruppendurchschnitt pro Minute](average-minute-audience-panel.md) | Analysieren Sie den Zielgruppendurchschnitt pro Minute für einen bestimmten Inhalt oder für einen benutzerdefinierten Zeitraum. |
+| [Freiform](freeform-panel.md) | Führen Sie unbegrenzt Vergleiche und Aufschlüsselungen durch und fügen Sie dann Visualisierungen hinzu, um eine aussagekräftige Daten-Story zu erzählen. |
+| [Medien-Zielgruppendurchschnitt pro Minute](average-minute-audience-panel.md) | Analysieren Sie die durchschnittliche Minutenreichweite der Zielgruppe für einen bestimmten Inhalt oder für einen benutzerdefinierten Zeitraum. |
 | [Gleichzeitige Medienbetrachtende](media-concurrent-viewers.md) | Analysieren Sie gleichzeitige Betrachtende über einen längeren Zeitraum. Sie erhalten Details zum maximalen gleichzeitigen Zugriff und die Möglichkeit, aufzuschlüsseln und zu vergleichen. |
 | [Verbrachte Zeit bei der Medienwiedergabe](/help/analyze/analysis-workspace/c-panels/media-playback-time-spent.md) | Analysieren Sie die Wiedergabedauer, um nachzuvollziehen, wo Spitzenzeiten bei gleichzeitigen Ansichten auftreten oder wo es zu Abbrüchen kommt. |
 | [Nächstes oder vorheriges Objekt](next-previous.md) | Zeigen Sie die nächsten oder vorherigen Seiten an, zu denen Personen navigieren. |
-| [Quick Insights](quickinsight.md) | Erstellen Sie im Nu eine Freiformtabelle und eine entsprechende Visualisierung, um Erkenntnisse schneller zu analysieren und bereitzustellen. |
+| [Quick Insights](quickinsight.md) | Erstellen Sie im Handumdrehen eine Freiformtabelle und eine entsprechende Visualisierung, um Erkenntnisse schneller zu gewinnen. |
 | [Seitenzusammenfassung](page-summary.md) | Erkunden Sie wichtige Statistiken zu bestimmten Seiten. |
 | [Segmentvergleich](/help/analyze/analysis-workspace/c-panels/c-segment-comparison/segment-comparison.md) | Vergleichen Sie schnell zwei Segmente über alle Datenpunkte hinweg, um automatisch relevante Unterschiede zu ermitteln. |
 
@@ -121,15 +119,15 @@ Sie können ein Panel wie folgt verwalten:
 
 * Um ein Panel zu reduzieren, wählen Sie ![ChevronDown](/help/assets/icons/ChevronDown.svg) aus.
 * Um ein reduziertes Panel anzuzeigen, wählen Sie ![ChevronLeft](/help/assets/icons/ChevronLeft.svg) aus.
-* Um ein Bedienfeld zu löschen, wählen Sie ![CrossSize200](/help/assets/icons/CrossSize200.svg) aus. Wählen Sie zum Rückgängigmachen **[!UICONTROL Bearbeiten]** > **[!UICONTROL Rückgängig]** (**[!UICONTROL *cmd *+*z *]**|**[!UICONTROL * Strg *+* z *]**).
-* Um einen Bereich zu verschieben, ziehen Sie den Bereich per Drag-and![Drop, sobald ein „Verschieben](/help/assets/icons/Move.svg) sichtbar ist (in der Regel, wenn Sie den Mauszeiger über die Kopfzeile bewegen).
+* Um ein Bedienfeld zu löschen, wählen Sie ![CrossSize200](/help/assets/icons/CrossSize200.svg). Wählen Sie zum Rückgängigmachen **[!UICONTROL Bearbeiten]** > **[!UICONTROL Rückgängig]** (**[!UICONTROL *cmd *+*z *]**|**[!UICONTROL * Ctrl *+* z *]**) aus.
+* Um einen Bereich zu verschieben, ziehen Sie den Bereich per Drag-and-Drop, sobald ein ![Verschieben](/help/assets/icons/Move.svg) sichtbar ist (in der Regel, wenn Sie den Mauszeiger über die Kopfzeile bewegen).
 
 
 ## Report Suite
 
-Jedes Panel ist mit einer [Report Suite](/help/admin/tools/manage-rs/report-suites-admin.md) verknüpft, die durch den ![Daten](/help/assets/icons/Data.svg)-**[!UICONTROL *Namen der Report Suite *]**&#x200B;im Dropdown-Menü oben rechts im Panel identifiziert wird.
+Jedes Panel ist mit einer [Report Suite](/help/admin/tools/manage-rs/report-suites-admin.md) verknüpft, die durch den ![Daten](/help/assets/icons/Data.svg)-**[!UICONTROL *Namen der Report Suite *]**im Dropdown-Menü oben rechts im Panel identifiziert wird.
 
-Wenn Sie ein neues Bedienfeld erstellen, basiert die Standard-Report Suite auf dem Bedienfeld, an dem Sie zuletzt im Analysis Workspace-Projekt gearbeitet haben.
+Wenn Sie ein neues Panel erstellen, basiert die Standard-Report-Suite auf der Report Suite des Panels, an dem Sie zuletzt im Analysis Workspace-Projekt gearbeitet haben.
 
 In einem Projekt können Sie je nach Anwendungsfällen Ihrer Analyse eine oder [viele Report Suites](/help/analyze/analysis-workspace/build-workspace-project/multiple-report-suites.md) verwenden.
 
@@ -139,18 +137,18 @@ Die Liste der Report Suites ist nach Relevanz sortiert, die Adobe anhand der Akt
 
 >[!IMPORTANT]
 >
->Die ausgewählte Report Suite legt fest, welche Dimensionen, Metriken und Segmente zum Erstellen von Visualisierungen in einem Bedienfeld verfügbar sind.
+>Die ausgewählte Report Suite legt fest, welche Dimensionen, Metriken und Segmente zum Erstellen von Visualisierungen in einem Panel verfügbar sind.
 >
 >
->Wenn Sie eine Report Suite für ein Bedienfeld wechseln, sind einige Komponenten in dieser neuen Report Suite möglicherweise nicht verfügbar. Diese Änderung kann dazu führen, dass Ihre Visualisierung nicht ordnungsgemäß gerendert wird. Möglicherweise werden Warnungen wie diese angezeigt:
+>Wenn Sie die Report Suite für ein Panel ändern, sind einige Komponenten in dieser neuen Report Suite möglicherweise nicht verfügbar. Diese Änderung kann dazu führen, dass Ihre Visualisierung nicht ordnungsgemäß gerendert wird. Möglicherweise werden Warnungen wie diese angezeigt:
 >
->* Dieses Bedienfeld enthält Komponenten, die in der ausgewählten Report Suite nicht aktiviert sind. Ändern Sie die Report Suite oder aktivieren Sie die erforderlichen Komponenten in der Report Suite.
+>* Dieses Panel enthält Komponenten, die in der ausgewählten Report Suite nicht aktiviert sind. Ändern Sie die Report Suite oder aktivieren Sie die erforderlichen Komponenten in der Report Suite.
 >* Visualisierung kann nicht gerendert werden: Überprüfen Sie Ihre Spalten und Zeilen, um sicherzustellen, dass sie gültige Komponenten enthalten.
 >
 
 ## Kalender
 
-Der Panel-Kalender steuert den Reporting-Datumsbereich für Tabellen und Visualisierungen innerhalb eines Panels.
+Der Kalender eines Panels steuert den Reporting-Datumsbereich für Tabellen und Visualisierungen innerhalb eines Panels.
 
 >[!NOTE]
 >
@@ -173,12 +171,12 @@ Alternativ können Sie eine **[!UICONTROL Voreinstellung]** aus dem Dropdown-Men
 
      Sie können den Text in Klammern auswählen (z. B. **[!UICONTROL Fester Start - täglich rollierend]**), um das Bedienfeld zu erweitern und Details für **[!UICONTROL Start]** und **[!UICONTROL Ende]** anzugeben.
 
-      1. Wählen Sie **[!UICONTROL Anfang von]**, **[!UICONTROL Ende von]** oder **[!UICONTROL Festgelegter Tag]** aus.
-      1. Wenn Sie **[!UICONTROL Anfang von]** oder **[!UICONTROL Ende von]** ausgewählt haben, können Sie einen vollständigen Ausdruck erstellen. Beispiel: **[!UICONTROL Ende von]** **[!UICONTROL Aktuelles Jahr]** **[!UICONTROL plus]** `1` **[!UICONTROL Tag]**. Wählen Sie den entsprechenden Wert für jeden einzelnen Teil des Ausdrucks aus.
-         * Wählen Sie einen Wert für den aktuellen Zeitraum aus, Beispiel: **[!UICONTROL aktuelles Jahr]**.
-         * Wählen Sie einen Wert für die zusätzliche Berechnung aus, z. B. **[!UICONTROL plus]**.
-         * Wenn Sie eine zusätzliche Berechnung angegeben haben, geben Sie einen Wert an. Zum Beispiel `1`.
-         * Wenn Sie eine zusätzliche Berechnung angegeben haben, wählen Sie den Zeitraum aus, der für die Berechnung verwendet werden soll, z. B. **[!UICONTROL Tag]**.
+     1. Wählen Sie **[!UICONTROL Anfang von]**, **[!UICONTROL Ende von]** oder **[!UICONTROL Festgelegter Tag]** aus.
+     1. Wenn Sie **[!UICONTROL Anfang von]** oder **[!UICONTROL Ende von]** ausgewählt haben, können Sie einen vollständigen Ausdruck erstellen. Beispiel: **[!UICONTROL Ende von]** **[!UICONTROL Aktuelles Jahr]** **[!UICONTROL plus]** `1` **[!UICONTROL Tag]**. Wählen Sie den entsprechenden Wert für jeden einzelnen Teil des Ausdrucks aus.
+        * Wählen Sie einen Wert für „aktuell“ aus. Beispiel: **[!UICONTROL aktuelles Jahr]**.
+        * Wählen Sie einen Wert für die zusätzliche Berechnung aus, z. B. **[!UICONTROL plus]**.
+        * Wenn Sie eine zusätzliche Berechnung angegeben haben, geben Sie einen Wert an. Zum Beispiel `1`.
+        * Wenn Sie eine zusätzliche Berechnung angegeben haben, wählen Sie den Zeitraum aus, der für die Berechnung verwendet werden soll, z. B. **[!UICONTROL Tag]**.
 
      Wählen Sie **[!UICONTROL Details ausblenden]** aus, um die Details für die Berechnung rollierender Termine auszublenden.
 
@@ -189,7 +187,7 @@ Wählen Sie **[!UICONTROL Auf alle Panels anwenden]** aus, um den Datumsbereich 
 
 ## Ablegebereich {#dropzone}
 
-Der Ablagebereich des Bedienfelds mit **[!UICONTROL _Komponente ablegen, um die Daten zu filtern oder aufzuschlüsseln_]** ermöglicht es Ihnen, die Daten für das Bedienfeld zu filtern oder aufzuschlüsseln. Die Segmente oder Aufschlüsselungen, die Sie zum Filtern oder Aufschlüsseln der Daten verwenden, gelten für alle Freiformtabellen und Visualisierungen im Bedienfeld.
+Der Ablagebereich des Bedienfelds mit der Bezeichnung **[!UICONTROL _Komponente ablegen, um die Daten zu filtern oder aufzuschlüsseln_]**, ermöglicht es Ihnen, die Daten für das Bedienfeld zu filtern oder aufzuschlüsseln. Die Segmente oder Aufschlüsselungen, die Sie zum Filtern oder Aufschlüsseln der Daten verwenden, gelten für alle Freiformtabellen und Visualisierungen im Bedienfeld.
 
 Segmente und Aufschlüsselungen ermöglichen eine kontrollierte Interaktion mit den Daten. Sie können beispielsweise ein Dropdown-Menü für Segmente für Typen von Mobilgeräten hinzufügen, damit Sie das Bedienfeld filtern können, indem Sie Tablet, Smartphone oder Desktop auswählen.
 
@@ -203,21 +201,21 @@ Die folgende Abbildung zeigt die verschiedenen Varianten von (Schnell-)Segmenten
 
 So fügen Sie (Schnellsegmente) oder Aufschlüsselungen hinzu oder ersetzen sie:
 
-1. Wählen Sie eine oder mehrere Komponenten in der Leiste Komponenten aus. Verwenden Sie ⇧+![Auswählen](/help/assets/icons/Select.svg) oder ^+![Auswählen](/help/assets/icons/Select.svg), um mehr als eine Komponente auszuwählen.
-1. Ziehen Sie die Auswahl in den Ablagebereich mit der Beschriftung **[!UICONTROL _Komponente ablegen, um die Daten zu filtern oder aufzuschlüsseln_]** ❶ oder über eine vorhandene Komponente, die bereits in der Nähe des Ablagebereichs platziert wurde.
-1. Es stehen zwei Optionen zur Verfügung, wenn ![Hinzufügen](/help/assets/icons/Add.svg) **[!UICONTROL Hinzufügen (zum Erstellen eines Dropdown-Menüs die Umschalttaste drücken)]** oder ![Umschalten](/help/assets/icons/Switch.svg) **[!UICONTROL Ersetzen (zum Hinzufügen zum Dropdown die Umschalttaste drücken)]**:
+1. Select - eine oder mehrere Komponenten in der Komponentenleiste. Verwenden Sie ⇧+![Select](/help/assets/icons/Select.svg) oder ^+![Select](/help/assets/icons/Select.svg), um mehr als eine Komponente auszuwählen.
+1. Ziehen Sie die Auswahl in den Ablagebereich mit der Beschriftung **[!UICONTROL _Komponente ablegen, um die Daten zu filtern oder aufzuschlüsseln_]** ❶, oder über eine vorhandene Komponente, die bereits in der Nähe des Ablagebereichs platziert wurde.
+1. Es stehen zwei Optionen zur Verfügung, wenn ![Hinzufügen](/help/assets/icons/Add.svg) **[!UICONTROL Hinzufügen (drücken Sie „Umschalt“, um ein Dropdown-Menü zu erstellen)]** oder ![Umschalten](/help/assets/icons/Switch.svg) **[!UICONTROL Ersetzen (drücken Sie „Umschalt“, um zum Dropdown-Menü hinzuzufügen)]** angezeigt wird:
 
-   ![Hinzufügen oder Ersetzen in Ablagebereich](assets/add-or-replace-to-drop-zone.png)
+   ![Zu Ablagebereich hinzufügen oder ersetzen](assets/add-or-replace-to-drop-zone.png)
 
    * Ziehen Sie die Auswahl in den Arbeitsbereich, um die folgenden Komponenten zu erstellen:
-      * [Segment](#segment) für alle Segmentkomponenten, die Sie ❷.
-      * [Schnellsegment](#quick-segment) für alle Nicht-Segmentkomponenten (Datumsbereiche, Metriken, Dimensionen, Dimensionselemente), die Sie ❸.
-   * Ziehen Sie die Auswahl **während Sie halten** ⇧ (Umschalt), um die folgenden Komponenten zu erstellen:
-      * Statisches Segment [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen nach den ausgewählten Segmenten gefiltert werden soll, die Sie ❹.
-      * Statisches Segment [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen nach den ausgewählten Datumsbereichen gefiltert werden soll, die Sie ❺.
-      * Statisches Segment [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen nach den ausgewählten Metriken gefiltert werden soll, die Sie ❻.
-      * Statisches Segment [Dropdown-Menü](#drop-down-menu) oder Aufschlüsselung [Dropdown-Menü](#drop-down-menu) *mit Elementen, nach denen für die ausgewählte Dimension (Elemente* gefiltert werden soll, die Sie ❼.
-      * Dynamisches Segment [Dropdown-Menü](#drop-down-menu) oder Aufschlüsselung [Dropdown-](#drop-down-menu)) mit Elementen, nach denen für die ausgewählten Dimensionen, die Sie ❽ ablegen, gefiltert oder aufgeschlüsselt werden soll.
+     * [Segment](#segment) für alle Segmentkomponenten, die Sie ablegen ❷.
+     * [Schnellsegment](#quick-segment) für alle Nicht-Segment-Komponenten (Datumsbereiche, Metriken, Dimensionen, Dimensionselemente), die Sie ablegen ❸.
+   * Auswahl **ablegen, während Sie** ⇧ (Umschalt) gedrückt halten, um die folgenden Komponenten zu erstellen:
+     * Statisches Segment [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen nach den ausgewählten Segmenten gefiltert werden soll, die Sie ❹ ablegen.
+     * Statisches Segment [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen nach den ausgewählten Datumsbereichen gefiltert werden soll, die Sie ❺ ablegen.
+     * Statisches Segment [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen nach den ausgewählten Metriken gefiltert werden soll, die Sie ❻ ablegen.
+     * Statisches Segment [Dropdown-Menü](#drop-down-menu) oder Aufschlüsselung [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen für die ausgewählte Dimension *Elemente* gefiltert oder aufgeschlüsselt werden soll, die Sie ❼ ablegen.
+     * Dynamisches Segment [Dropdown-Menü](#drop-down-menu) oder Aufschlüsselung [Dropdown-Menü](#drop-down-menu) mit Elementen, nach denen für die ausgewählten Dimensionen, die Sie ❽ ablegen, gefiltert oder aufgeschlüsselt werden soll.
 
 
 ### Segment
@@ -226,11 +224,11 @@ Jede Segmentkomponente, die Sie ablegen, wird zum Segmentieren des Bedienfelds v
 
 ### Schnellsegment
 
-Jede Nicht-Segment-Komponente (Dimension, Dimensionselement, Metrik, Datumsbereich), die abgelegt wird, definiert ein [Schnellsegment](#quick-segment) zum Segmentieren des Bedienfelds. Verwenden Sie eine beliebige Nicht-Segment-Komponente, um ein Schnellsegment ohne Verwendung von [Segment Builder) &#x200B;](/help/components/segmentation/segmentation-workflow/seg-quick.md) erstellen. Ein auf diese Weise erstelltes Segment wird automatisch als Segment auf Ereignisebene definiert und standardmäßig mit **[!UICONTROL Schnellsegment]** gekennzeichnet.
+Jede Nicht-Segment-Komponente (Dimension, Dimensionselement, Metrik, Datumsbereich), die abgelegt wird, definiert ein [Schnellsegment](#quick-segment) zum Segmentieren des Bedienfelds. Verwenden Sie eine beliebige Nicht-Segment-Komponente, um ein Schnellsegment zu erstellen, ohne den [Segment Builder](/help/components/segmentation/segmentation-workflow/seg-quick.md) zu verwenden. Ein auf diese Weise erstelltes Segment wird automatisch als Segment auf Ereignisebene definiert und standardmäßig mit **[!UICONTROL Schnellsegment]** gekennzeichnet.
 
 Alternativ können Sie ![FilterAdd](/help/assets/icons/FilterAdd.svg) verwenden, um ein Schnellsegment zu erstellen.
 
-Informationen [&#x200B; Erstellen und Verwalten &#x200B;](/help/components/segmentation/segmentation-workflow/seg-quick.md) Schnellsegmenten finden Sie unter „Schnellsegmente“.
+Wie Sie Schnellsegmente erstellen und verwalten, erfahren Sie unter [Schnellsegmente](/help/components/segmentation/segmentation-workflow/seg-quick.md).
 
 
 ### Dropdown-Menü
@@ -238,12 +236,12 @@ Informationen [&#x200B; Erstellen und Verwalten &#x200B;](/help/components/segme
 Ein Dropdown-Menü, das erstellt wird, während Sie ⇧ gedrückt halten, kann:
 
 * enthalten eine [statische](#static) oder [dynamische](#dynamic) Liste von Elementen.
-* Verhalten Sie sich [einen Bereich filtern](#filter) oder [einen Bereich aufschlüsseln](#breakdown).
+* Verhalten Sie sich so, dass Sie [einen Bereich filtern](#filter) oder [einen Bereich aufschlüsseln](#breakdown).
 
 
 #### Statisch
 
-Für ausgewählte Dimensionen (Elemente), Metriken *Segmente und* werden statische Dropdown-Menüs erstellt. Die Elemente in einem statischen Dropdown-Menü basieren auf den ausgewählten Komponenten, die Sie ablegen, und die Elemente ändern sich nicht, wenn Sie Komponenten hinzufügen oder ersetzen.
+Für ausgewählte Dimension *Elemente*, Metriken, Segmente und Datumsbereiche werden statische Dropdown-Menüs erstellt. Die Elemente in einem statischen Dropdown-Menü basieren auf den ausgewählten Komponenten, die Sie ablegen, und die Elemente ändern sich nicht, wenn Sie Komponenten hinzufügen oder ersetzen.
 
 
 #### Dynamisch
@@ -255,23 +253,23 @@ Die verfügbaren Elemente in einem dynamischen Dropdown-Menü basieren auf:
 * die Daten, die aus ausgewählten Elementen in anderen Dropdown-Menüs, Segmenten und Schnellsegmenten in der Dropzone des Bedienfelds resultieren, und
 * Die im Berichtsbereich des Bedienfelds verfügbaren Daten.
 
-Sie können beispielsweise zwei dynamische Dropdown-Menüs mit der Dimension Land und der Dimension Stadt hinzufügen. Wenn Sie ein Land aus dem Dropdownmenü **[!UICONTROL Länder]** auswählen, wird das **[!UICONTROL Städte]**-Dropdown-Menü dynamisch angepasst, sodass nur Städte innerhalb des ausgewählten Landes angezeigt werden. Wenn Sie zusätzliche statische Dropdown-Menüs haben, wirken sich die in diesen Dropdown-Menüs ausgewählten Elemente auch auf die verfügbaren Elemente in den dynamischen Dropdown-Menüs aus. Elemente, die in dynamischen Dropdown-Menüs ausgewählt werden, wirken sich nicht auf verfügbare Elemente in statischen Dropdown-Menüs aus.
+Sie können beispielsweise zwei dynamische Dropdown-Menüs mit der Dimension Land und der Dimension Stadt hinzufügen. Wenn Sie ein Land aus dem Dropdown-Menü **[!UICONTROL Länder]** auswählen, wird das Dropdown-Menü **[!UICONTROL Städte]** dynamisch angepasst, sodass nur Städte innerhalb des ausgewählten Landes angezeigt werden. Wenn Sie zusätzliche statische Dropdown-Menüs haben, wirken sich die in diesen Dropdown-Menüs ausgewählten Elemente auch auf die verfügbaren Elemente in den dynamischen Dropdown-Menüs aus. Elemente, die in dynamischen Dropdown-Menüs ausgewählt werden, wirken sich nicht auf verfügbare Elemente in statischen Dropdown-Menüs aus.
 
 
 #### Filtern eines Bedienfelds
 
-Für jede Metrik, jedes Segment oder jede Datumsbereichskomponente, die Sie ablegen **während Sie** halten⇧ wird ein Dropdown-Menü für Segmente erstellt. Dieses Dropdown-Menü ermöglicht es Ihnen, das Bedienfeld nach Elementen zu filtern, die für die abgelegte Komponente verfügbar sind.
+Für jede Metrik, jedes Segment oder jede Datumsbereichskomponente, die Sie **ablegen, während Sie** ⇧ halten, wird ein Dropdown-Menü für Segmente erstellt. Dieses Dropdown-Menü ermöglicht es Ihnen, das Bedienfeld nach Elementen zu filtern, die für die abgelegte Komponente verfügbar sind.
 
-Für jede *Dimension*-Komponente, die Sie ablegen **während Sie** halten⇧ wird ein Dropdown-Menü für Segmente erstellt. Dieses Dropdown-Menü ermöglicht es Ihnen, das Bedienfeld basierend auf den Elementen zu filtern, die für die abgelegten Dimensionselemente ([statisches](#static) Dropdown-Menü für Segmente) oder die Dimensionskomponente ([dynamisches](#dynamic) Dropdown-Menü für Segmente) verfügbar sind. So konfigurieren Sie das Dropdown-Menü explizit, um einen Bereich mithilfe von Segmenten zu filtern:
+Für jede *Dimension*-Komponente, die Sie **ablegen, während Sie** ⇧ halten, wird ein Dropdown-Menü für Segmente erstellt. Dieses Dropdown-Menü ermöglicht es Ihnen, das Bedienfeld anhand der Elemente zu filtern, die für die abgelegten Dimensionselemente ([statisches](#static) Segment-Dropdown-Menü) oder die Dimensionskomponente ([dynamisches](#dynamic) Segment-Dropdown-Menü) verfügbar sind. So konfigurieren Sie das Dropdown-Menü explizit, um einen Bereich mithilfe von Segmenten zu filtern:
 
-* Wählen Sie ![Aufschlüsselung](/help/assets/icons/Breakdown.svg) und wählen Sie ![Filter](/help/assets/icons/Filter.svg) **[!UICONTROL Segment]** | **[!UICONTROL Filtert die Daten im]** aus dem Kontextmenü für die ❾.
+* Select ![Aufschlüsselung](/help/assets/icons/Breakdown.svg) und Auswahl ![Filtern](/help/assets/icons/Filter.svg) **[!UICONTROL Segment]** | **[!UICONTROL Filtert die Daten im Bedienfeld]** aus dem Kontextmenü für die Komponente ❾.
 
 
-#### Aufschlüsseln eines Bedienfelds
+#### Aufschlüsseln eines Panels
 
-Für jede *Dimension*-Komponente, die Sie ablegen **während Sie** halten⇧ wird ein Dropdown-Menü für Segmente erstellt. Sie können dieses Dropdown-Menü so konfigurieren, dass das Bedienfeld auf der Grundlage der Elemente aufgeschlüsselt wird, die für die abgelegten Dimensionselemente ([statisches](#static) Aufschlüsselungs-Dropdown-Menü) oder die Dimensionskomponente ([dynamisches](#dynamic) Aufschlüsselungs-Dropdown-Menü) verfügbar sind. So konfigurieren Sie das Dropdown-Menü explizit so, dass ein Bedienfeld mithilfe von Aufschlüsselungen aufgeschlüsselt wird:
+Für jede *Dimension*-Komponente, die Sie **ablegen, während Sie** ⇧ halten, wird ein Dropdown-Menü für Segmente erstellt. Sie können dieses Dropdown-Menü so konfigurieren, dass das Bedienfeld auf der Grundlage der Elemente aufgeschlüsselt wird, die für die abgelegten Dimensionselemente ([statisches](#static) Aufschlüsselungs-Dropdown-Menü) oder die Dimensionskomponente ([dynamisches](#dynamic) Aufschlüsselungs-Dropdown-Menü) verfügbar sind. So konfigurieren Sie das Dropdown-Menü explizit so, dass ein Bedienfeld mithilfe von Aufschlüsselungen aufgeschlüsselt wird:
 
-* Wählen Sie ![Filter](/help/assets/icons/Filter.svg) und wählen Sie ![Aufschlüsselung](/help/assets/icons/Breakdown.svg) **[!UICONTROL Aufschlüsselung]** | **[!UICONTROL Aufschlüsselung der Daten im]** aus dem Kontextmenü für die ❾.
+* Select ![Filtern](/help/assets/icons/Filter.svg) und wählen Sie ![Aufschlüsselung](/help/assets/icons/Breakdown.svg) **[!UICONTROL Aufschlüsselung]** | **[!UICONTROL Aufschlüsselung der Daten im Bedienfeld]** aus dem Kontextmenü für die Komponente ❾.
 
 >[!IMPORTANT]
 >
@@ -286,15 +284,15 @@ Erwägen Sie in den folgenden Szenarien, einen Bereich aufzuschlüsseln, anstatt
 
 * Wenn Sie Attribution-aktivierte Metriken in Ihrem Bedienfeld verwenden, löschen Segmente häufig Ihre Attribution-aktivierten Metriken. Aufschlüsselungen werden an einer anderen Stelle innerhalb der Abfrage angewendet, die ausgeführt wird, um die Daten für Ihr Bedienfeld abzurufen. Daher werden diese Attribut-aktivierten Metriken bei Aufschlüsselungen nicht gelöscht.
 
-  Sehen Sie als Beispiel den Unterschied zwischen der auf dem Attribut **[!UICONTROL Online-Umsatz]** basierenden Metrik bei Verwendung eines Segments **[!UICONTROL Luma:]**![&#x200B; Filter](/help/assets/icons/Filter.svg) **[!UICONTROL Women]** und eines **[!UICONTROL Luma: Produktkategorie]** ![](/help/assets/icons/Breakdown.svg) Aufschlüsselung **[!UICONTROL Women]**.
+  Ein Beispiel finden Sie im Unterschied zur Metrik **[!UICONTROL Online-Umsatz]** mit Attribut bei Verwendung eines **[!UICONTROL Luma: Produktkategorie]** ![Filters](/help/assets/icons/Filter.svg) **[!UICONTROL Frauen]**-Segments gegenüber einer **[!UICONTROL Luma: Produktkategorie]** ![Aufschlüsselung](/help/assets/icons/Breakdown.svg) **[!UICONTROL Frauen]**.
 
   ![Attributbasierte Metriken: Filter versus Aufschlüsselung](assets/attribute-filter-breakdown.png)
 
 * Wenn Sie eine Dimension auf Unterereignis-Ebene in einem Aufschlüsselungs-Dropdown-Menü verwenden, werden die Aufschlüsselungen auf dieser Unterereignis-Ebene ausgeführt. Stattdessen werden Segmente innerhalb eines Dropdown-Menüs Segmente auf Ereignisebene ausgeführt.
 
-  Sehen Sie sich als Beispiel den Unterschied zwischen der Metrik **[!UICONTROL Online-Umsatz]** an, wenn Sie ein Segment **[!UICONTROL Luma:]**-![Filter](/help/assets/icons/Filter.svg) **[!UICONTROL Tops]** im Vergleich zu einem Segment **[!UICONTROL Luma: Produktunterkategorie]**![](/help/assets/icons/Breakdown.svg) Aufschlüsselung **[!UICONTROL Tops]** verwenden. Die Aufschlüsselung führt die Abfrage explizit auf der Ebene der Unterereignisse aus, während das Segment die Abfrage auf der Ereignisebene ausführt.
+  Ein Beispiel hierfür finden Sie den Unterschied zwischen der Metrik **[!UICONTROL Online-Umsatz]** bei Verwendung eines Segments mit **[!UICONTROL Luma: Produktunterkategorie]** ![Filter](/help/assets/icons/Filter.svg) **[!UICONTROL Tops]** und einer **[!UICONTROL Luma: Produktunterkategorie]** ![Aufschlüsselung](/help/assets/icons/Breakdown.svg) **[!UICONTROL Tops]**. Die Aufschlüsselung führt die Abfrage explizit auf der Ebene der Unterereignisse aus, während das Segment die Abfrage auf der Ereignisebene ausführt.
 
-  ![Auf Unterereignissen basierende Metriken: Filter versus Aufschlüsselung](assets/sub-event-filter-breakdown.png)
+  ![Metriken auf Basis von Unterereignissen: Filter versus Aufschlüsselung](assets/sub-event-filter-breakdown.png)
 
 ### Verwalten
 
@@ -302,30 +300,30 @@ Sie können die Komponenten im Ablagebereich wie folgt verwalten:
 
 | Was zu tun ist in der Ablagefläche des Bedienfelds… | Vorgehensweise… |
 |---|---|
-| So entfernen Sie ein Segment oder Schnellsegment. | Wählen ![CrossSize300](/help/assets/icons/CrossSize300.svg) innerhalb der Komponente aus. |
-| So entfernen Sie ein ausgewähltes Element aus einem Dropdown-Menü. | Wählen Sie ![CrossSize100](/help/assets/icons/CrossSize100.svg) innerhalb des Elements aus. |
-| So entfernen Sie alle ausgewählten Elemente aus einem Dropdown-Menü. | Wählen ![CrossSize200](/help/assets/icons/CrossSize200.svg) im Dropdown-Menü aus. |
-| So bearbeiten Sie die Beschriftung einer beliebigen Komponente. | Bewegen Sie den Mauszeiger über die Beschriftung für die Komponente und wählen Sie ![Bearbeiten](/help/assets/icons/Edit.svg). |
-| So löschen Sie die Beschriftung einer Komponente. | Bewegen Sie den Mauszeiger über die Beschriftung für die Komponente und **[!UICONTROL Sie]** Kontextmenü für die Komponente auf „Beschriftung löschen“. |
-| So löschen Sie die Komponente aus dem Ablagebereich. | Wählen **[!UICONTROL Dropdown löschen]** aus dem Kontextmenü für die Komponente aus. |
-| Um Informationen zu einem Segment oder Schnellsegment zu erhalten. | Bewegen Sie den Mauszeiger über die Komponente und wählen ![Info](/help/assets/icons/Info.svg) aus, um das Datenwörterbuch mit Informationen zur Komponente zu öffnen. |
-| Um Informationen über die Komponente zu erhalten, die ein Dropdown-Menü definiert. | Bewegen Sie den Mauszeiger über das Dropdown-Menü und wählen Sie ![InfoOutline](/help/assets/icons/InfoOutline.svg) aus, um das Datenwörterbuch mit Informationen zur Komponente zu öffnen. |
-| So bearbeiten Sie ein Schnellsegment: | Bewegen Sie den Mauszeiger über das Schnellsegment und wählen Sie ![Bearbeiten](/help/assets/icons/Edit.svg) aus. Weitere Informationen finden [&#x200B; unter &#x200B;](/help/components/segmentation/segmentation-workflow/seg-quick.md)Schnellsegmente“. |
-| So fordern Sie eine Auswahl für ein Dropdown-Menü an. | Wählen **[!UICONTROL Auswahl erforderlich]** aus dem Kontextmenü für die Komponente aus. |
-| , um für ein Dropdown-Menü keinen Filter zuzulassen. | Wählen **[!UICONTROL Keine Filter zulassen]** aus dem Kontextmenü für die Komponente aus. |
-| So setzen Sie alle Komponenten zurück und löschen alle Auswahlen für Dropdown-Menüs. | Wählen Sie **[!UICONTROL Alle zurücksetzen]** aus. |
+| So entfernen Sie ein Segment oder Schnellsegment. | Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) innerhalb der Komponente. |
+| So entfernen Sie ein ausgewähltes Element aus einem Dropdown-Menü. | Select ![CrossSize100](/help/assets/icons/CrossSize100.svg) innerhalb des Elements. |
+| So entfernen Sie alle ausgewählten Elemente aus einem Dropdown-Menü. | Select ![CrossSize200](/help/assets/icons/CrossSize200.svg) im Dropdown-Menü. |
+| So bearbeiten Sie die Beschriftung einer beliebigen Komponente. | Bewegen Sie den Mauszeiger über die Beschriftung für die Komponente und wählen Sie ![Bearbeiten](/help/assets/icons/Edit.svg) aus. |
+| So löschen Sie die Beschriftung einer Komponente. | Bewegen Sie den Mauszeiger über die Beschriftung für die Komponente und wählen Sie **[!UICONTROL Beschriftung löschen]** aus dem Kontextmenü für die Komponente. |
+| So löschen Sie die Komponente aus dem Ablagebereich. | Select **[!UICONTROL Löschen Sie die Dropdown-Liste]** aus dem Kontextmenü für die Komponente. |
+| Um Informationen zu einem Segment oder Schnellsegment zu erhalten. | Bewegen Sie den Mauszeiger über die Komponente und wählen Sie ![Info](/help/assets/icons/Info.svg) aus, um das Datenwörterbuch mit Informationen zur Komponente zu öffnen. |
+| Um Informationen über die Komponente zu erhalten, die ein Dropdown-Menü definiert. | Bewegen Sie den Mauszeiger über das Dropdown-Menü und wählen Sie ![InfoOutline](/help/assets/icons/InfoOutline.svg), um das Datenwörterbuch mit Informationen zur Komponente zu öffnen. |
+| So bearbeiten Sie ein Schnellsegment: | Bewegen Sie den Mauszeiger über das Schnellsegment und wählen Sie ![Bearbeiten](/help/assets/icons/Edit.svg) aus. Weitere Informationen finden Sie unter [Schnellsegmente](/help/components/segmentation/segmentation-workflow/seg-quick.md). |
+| So fordern Sie eine Auswahl für ein Dropdown-Menü an. | Select **[!UICONTROL Auswahl erforderlich]** aus dem Kontextmenü für die Komponente. |
+| , um für ein Dropdown-Menü keinen Filter zuzulassen. | Select **[!UICONTROL Kein Filter zulassen]** aus dem Kontextmenü für die Komponente. |
+| So setzen Sie alle Komponenten zurück und löschen alle Auswahlen für Dropdown-Menüs. | Select **[!UICONTROL Alle zurücksetzen]**. |
 
 
 
 >[!BEGINSHADEBOX]
 
-Siehe ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Verwenden von Filtern in Analysis Workspace](https://experienceleague.adobe.com/de/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"} für ein Demovideo.
+Ein Demovideo finden Sie unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Verwenden von Filtern in Analysis Workspace](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/analysis-workspace/using-panels/using-drop-down-filters){target="_blank"}.
 
 >[!ENDSHADEBOX]
 
 >[!BEGINSHADEBOX]
 
-Siehe ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Dynamische Dropdown-](https://experienceleague.adobe.com/de/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"}) für ein Demovideo.
+Ein Demo-Video finden Sie unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Dynamische Dropdown-Menüs](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/tips-and-tricks/dynamic-drop-downs){target="_blank"}.
 
 {{videocja}}
 
@@ -335,7 +333,7 @@ Siehe ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Dynamische Dro
 
 ## Kontextmenü
 
-Weitere Funktionen für ein Panel sind über ein Kontextmenü (Rechtsklick) auf der Panel-Überschrift verfügbar.
+Weitere Funktionen für ein Panel sind über ein Kontextmenü (per Rechtsklick) auf der Panel-Kopfzeile verfügbar.
 
 ![Die Rechtsklick-Optionen für eine Panel-Überschrift.](assets/right-click-menu.png)
 
@@ -348,12 +346,12 @@ Die folgenden Optionen sind verfügbar:
 | **[!UICONTROL Report Suite auf alle Bedienfelder anwenden]** | Die Report Suite für dieses Bedienfeld auf alle anderen Bedienfelder im Projekt anwenden. |
 | **[!UICONTROL Panel kopieren]** | Kopieren Sie ein Panel, sodass Sie es an einer anderen Stelle innerhalb des Projekts oder in ein anderes Projekt einfügen können. |
 | **[!UICONTROL Panel duplizieren]** | Fertigt ein exaktes Duplikat des aktuellen Panels an, das Sie dann bearbeiten können. |
-| **[!UICONTROL Alle Bedienfelder reduzieren]** | Ermöglicht es Ihnen, alle Projektbedienfelder zu reduzieren. |
-| **[!UICONTROL Alle Bedienfelder erweitern]** | Ermöglicht es Ihnen, alle Projektbedienfelder zu erweitern. |
-| **[!UICONTROL Alle Visualisierungen im Bedienfeld reduzieren]** | Ermöglicht es Ihnen, alle Visualisierungen im aktuellen Bedienfeld zu reduzieren. |
-| **[!UICONTROL Alle Visualisierungen im Bedienfeld erweitern]** | Ermöglicht es Ihnen, alle Visualisierungen im aktuellen Bedienfeld zu erweitern. |
-| **[!UICONTROL Beschreibung bearbeiten]** | Hiermit können Sie einen Text zur Beschreibung des Bedienfelds hinzufügen (oder bearbeiten). |
-| **[!UICONTROL Bereichslink abrufen]** | Ermöglicht es Ihnen, Personen zu einem bestimmten Bedienfeld innerhalb eines Projekts zu leiten. Wenn der Link ausgewählt wird, muss sich die empfangende Person anmelden, bevor sie genau zu dem Bedienfeld weitergeleitet wird, zu dem eine Verknüpfung besteht. |
+| **[!UICONTROL Alle Bedienfelder reduzieren]** | Reduzieren Sie alle Projekt-Panels. |
+| **[!UICONTROL Alle Bedienfelder erweitern]** | Erweitern Sie alle Projekt-Panels. |
+| **[!UICONTROL Alle Visualisierungen im Bedienfeld reduzieren]** | Reduzieren Sie alle Visualisierungen im aktuellen Panel. |
+| **[!UICONTROL Alle Visualisierungen im Bedienfeld erweitern]** | Erweitern Sie alle Visualisierungen im aktuellen Panel. |
+| **[!UICONTROL Beschreibung bearbeiten]** | Fügen Sie eine Textbeschreibung für das Panel hinzu oder bearbeiten Sie sie. |
+| **[!UICONTROL Bereichslink abrufen]** | Leiten Sie eine Person zu einem bestimmten Panel innerhalb eines Projekts. Wenn der Link ausgewählt wird, muss sich die empfangende Person anmelden, bevor sie genau zu dem Bedienfeld weitergeleitet wird, zu dem eine Verknüpfung besteht. |
 
 ## Konfiguration
 

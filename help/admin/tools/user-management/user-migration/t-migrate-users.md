@@ -22,24 +22,22 @@ topic_v2:
     internal-label: Administration
 source-git-commit: c2ae876122715b4fa6367326dc23479dd9648021
 workflow-type: tm+mt
-source-wordcount: 405
+source-wordcount: '405'
 ht-degree: 72%
-
 ---
-
 # Migrieren von Analytics-Benutzerkonten für Adobe IDs
 
 Migrieren Sie Benutzer aus dem vormaligen Analytics User Management-System in die Admin Console.
 
 >[!NOTE]
 >
->Wenn ein Administrator, der nicht bei CX Enterprise angemeldet ist, versucht, auf das Tool für die Benutzer-ID-Migration zuzugreifen, wird er zur Anmeldeseite von CX Enterprise weitergeleitet.
+>Wenn Admins, die nicht bei CX Enterprise angemeldet sind, versuchen, auf das Tool für die Benutzer-ID-Migration zuzugreifen, werden sie zur Anmeldeseite von CX Enterprise weitergeleitet.
 
 1. Navigieren Sie zu **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL Benutzer-ID-Migration]**.
 
    ![](/help/admin/tools/user-management/user-migration/assets/migration-progress.png)
 
-   Die Seite „Benutzer-ID-Migration“ *zwei Abschnitte:* und *Benutzerinformationen*.
+   Die Seite „Benutzer-ID-Migration“ hat zwei Abschnitte: *Migrationsfortschritt* und *Benutzerinformationen*.
 
 ## Migrationsfortschritt
 
@@ -57,7 +55,7 @@ Migrieren Sie Benutzer aus dem vormaligen Analytics User Management-System in di
    </tr> 
    <tr> 
       <td colname="col1"> <p>Legacy-Anmeldung deaktiviert </p> </td> 
-      <td colname="col2"> <p>Ältere Anmeldedaten mit einer Unternehmens-ID sind deaktiviert. Anwender greifen jetzt über ihre Adobe ID oder Enterprise ID auf CX Enterprise zu. Wenn alle Benutzer diese Phase erreicht haben, ist die Migration abgeschlossen. </p> <p>Bei der Migration ist die bisherige Anmeldung deaktiviert. Benutzer werden zu <span class="filepath">experiencecloud.adobe.com</span> umgeleitet und müssen sich mit der Adobe ID oder Enterprise ID anmelden. </p> </td> 
+      <td colname="col2"> <p>Ältere Anmeldedaten mit einer Unternehmens-ID sind deaktiviert. Benutzende greifen jetzt über ihre Adobe ID oder Enterprise ID auf CX Enterprise zu. Wenn alle Benutzer diese Phase erreicht haben, ist die Migration abgeschlossen. </p> <p>Bei der Migration ist die bisherige Anmeldung deaktiviert. Benutzer werden zu <span class="filepath">experiencecloud.adobe.com</span> umgeleitet und müssen sich mit der Adobe ID oder Enterprise ID anmelden. </p> </td> 
    </tr> 
    </tbody> 
    </table>
@@ -76,11 +74,11 @@ In den Benutzerinformationen werden die Benutzer in Ihrer Organisation, getrennt
 <tbody> 
 <tr> 
    <td colname="col1"> <p>Domain </p> </td> 
-   <td colname="col2"> <p>Domains sind spezifisch für die E-Mail-IDs der aktuellen Analytics-Benutzerbasis. Eine Domain kann nur von einem einzigen Unternehmen und nur durch Systemadministratoren in Anspruch genommen werden. Weitere Informationen finden Sie unter <a href="https://helpx.adobe.com/de/enterprise/help/request-access-to-claimed-domain.html">Anfordern des Zugriffs auf eine beanspruchte Domain</a>. </p> </td> 
+   <td colname="col2"> <p>Domains sind spezifisch für die E-Mail-IDs der aktuellen Analytics-Benutzerbasis. Eine Domain kann nur von einer einzigen Organisation und nur von Systemadmins beansprucht werden. Weitere Informationen finden Sie unter <a href="https://helpx.adobe.com/de/enterprise/help/request-access-to-claimed-domain.html">Anfordern des Zugriffs auf eine beanspruchte Domain</a>. </p> </td> 
 </tr> 
 <tr> 
    <td colname="col1"> <p>Domain angefordert </p> </td> 
-   <td colname="col2"> <p>Wenn Sie Benutzende als Enterprise- oder Federated IDs migrieren möchten, müssen Sie Systemadministrator bzw. Systemadministratorin sein und eine verfügbare Domain über die Adobe Admin Console anfordern, bevor Sie Benutzende migrieren können. <a href="https://helpx.adobe.com/de/enterprise/help/identity.html">Weitere Informationen</a>. </p> <p>Wenn Sie keine Domänen für Enterprise- oder Federated IDs anfordern möchten, überspringen Sie diesen Schritt und migrieren Sie Benutzer als Adobe IDs. Erfahren Sie <a href="https://helpx.adobe.com/de/enterprise/help/identity.html">hier</a> mehr über ID-Typen. </p> </td> 
+   <td colname="col2"> <p>Wenn Sie Benutzende als Enterprise- oder föderierte IDs migrieren möchten, müssen Sie Systemadmin sein und eine verfügbare Domain über die Adobe Admin Console beanspruchen, bevor Sie Benutzende migrieren können. <a href="https://helpx.adobe.com/de/enterprise/help/identity.html">Weitere Informationen</a>. </p> <p>Wenn Sie keine Domains für Enterprise- oder föderierte IDs beanspruchen möchten, überspringen Sie diesen Schritt und migrieren Sie Benutzende als Adobe IDs. Erfahren Sie <a href="https://helpx.adobe.com/de/enterprise/help/identity.html">hier</a> mehr über ID-Typen. </p> </td> 
 </tr> 
 </tbody> 
 </table>

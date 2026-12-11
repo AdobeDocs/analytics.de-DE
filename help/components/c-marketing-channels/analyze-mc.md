@@ -1,6 +1,6 @@
 ---
 title: Analysieren von Marketing-Kanälen
-description: Erfahren Sie, wie Sie die Dimensionen von Marketing-Kanäle in Workspace verwenden.
+description: Erfahren Sie, wie Sie die Dimensionen der Marketing-Kanäle in Workspace verwenden.
 feature: Marketing Channels
 exl-id: 7030e41a-4e92-45c7-9725-66a3ef019313
 TQID: 'https://experienceleague.adobe.com/XWjRuwOusH-TsOb5rzG8rAIkye3faYxfZzyQOMrav3Q'
@@ -40,7 +40,7 @@ ht-degree: 77%
 
 >[!NOTE]
 >
->Um die Effektivität von Marketing-Kanälen für Attribution und Adobe Analytics zu maximieren, haben wir einige [überarbeitete Best Practices“ &#x200B;](/help/components/c-marketing-channels/mchannel-best-practices.md).
+>Um die Effektivität von Marketing-Kanälen für Attribution und Adobe Analytics zu maximieren, haben wir einige [überarbeitete Best Practices](/help/components/c-marketing-channels/mchannel-best-practices.md) veröffentlicht.
 >
 >Analytics-Admins können Marketing-Kanäle für ihre Organisationen verwalten, wie unter [Verwalten von Marketing-Kanälen](/help/admin/tools/manage-rs/edit-settings/marketing-channels/c-channels.md) beschrieben.
 
@@ -50,15 +50,15 @@ Sie möchten wahrscheinlich wissen, welcher Ihrer Marketing-Kanäle der effektiv
 
 | Dimension/Metrik | Definition |
 | --- | --- |
-| Marketing-Kanal | Dies ist die empfohlene Dimension für Marketing-Kanäle. Attributionsmodelle können zur Laufzeit darauf angewendet werden. Diese Dimension verhält sich identisch mit den Dimensionen des Letztkontakt-Kanals, ist jedoch anders gekennzeichnet, um Verwirrung bei der Verwendung mit einem anderen Attributionsmodell zu vermeiden. |
+| Marketing-Kanal | Dies ist die empfohlene Dimension für Marketing-Kanäle. Attributionsmodelle können zur Laufzeit darauf angewendet werden. Diese Dimension verhält sich identisch wie die Dimension „Letztkontakt-Kanal“, ist jedoch anders gekennzeichnet, um Verwirrung bei der Verwendung mit einem anderen Attributionsmodell zu vermeiden. |
 | Letztkontakt-Kanal | Veraltete Dimension mit vorab angewendetem und unveränderlichem Letztkontakt-Attributionsmodell. |
 | Erstkontakt-Kanal | Veraltete Dimension mit vorab angewendetem und unveränderlichem Erstkontakt-Attributionsmodell. |
-| Marketing-Kanalinstanzen | Diese Metrik misst, wie oft ein Marketing-Kanal in einer Bildanforderung definiert wurde, einschließlich standardmäßiger Seitenansichten und benutzerspezifischer Link-Aufrufe. Enthält keine persistenten Werte. |
-| Neue Interaktionen | Diese Metrik ähnelt Instanzen, wird jedoch nur inkrementiert, wenn in einer Bildanfrage ein Erstkontakt-Marketing-Kanal definiert wird. |
+| Marketing-Kanalinstanzen | Diese Metrik misst, wie oft ein Marketing-Kanal in einer Bildanforderung definiert wurde, einschließlich Standard-Seitenansichten und benutzerspezifischer Linkaufrufe. Enthält keine persistenten Werte. |
+| Neue Interaktionen | Diese Metrik ähnelt Instanzen, wird jedoch nur inkrementiert, wenn in einer Bildanforderung ein First-Touch-Marketing-Kanal definiert wird. |
 
 ## Basisanalyse
 
-Diese Freiform-Tabelle zeigt die Metriken „Online-Bestellungen“, „Online-Umsatz“ und „Konversionsrate“ für jeden Marketing-Kanal an:
+Diese Freiformtabelle zeigt die Metriken „Online-Bestellungen“, „Online-Umsatz“ und die „Konversionsrate“ für jeden Marketing-Kanal an:
 
 ![](assets/mc-viz1.png)
 
@@ -78,7 +78,7 @@ Details zu Marketing-Kanälen gehen tiefer in jeden Kanal ein, um Ihnen spezifis
 
 ## Anwenden von Attributionsmodellen
 
-Sie können [Attribution](/help/analyze/analysis-workspace/attribution/overview.md) verwenden, um verschiedene Attributionsmodelle sofort anzuwenden:
+Mit [Attribution](/help/analyze/analysis-workspace/attribution/overview.md) können Sie verschiedene Attributionsmodelle sofort anwenden:
 
 ![](assets/mc-viz5.png)
 

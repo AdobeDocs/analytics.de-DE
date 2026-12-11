@@ -43,33 +43,31 @@ topic_v2:
     internal-label: Optimization
 source-git-commit: 7d733a6375f6c6009563bc53f5a3ff090dbc48ed
 workflow-type: tm+mt
-source-wordcount: 1132
+source-wordcount: '1132'
 ht-degree: 9%
-
 ---
-
 # Advertising Analytics
 
 Mit Advertising Analytics können Sie alle Paid Search-Daten von Google Ads und Microsoft Advertising in Adobe Analytics nebeneinander anzeigen. Zuvor mussten alle Google Ads- oder Microsoft Advertising-Daten in Adobe Advertising oder in jeder entsprechenden Anzeigenschnittstelle angezeigt werden. Sie können jetzt Impressions-, Klick- und Kostendaten direkt von Suchmaschinen sowie AMO ID-Instanzen (Klickinstanzen) erhalten.
 
-Indem Sie die Daten aus diesen Suchmaschinen in Adobe Analytics zusammenführen, können Sie dieselben Daten mithilfe von Analysis Workspace analysieren. Eine neue Vorlage [Paid Search Performance](/help/integrate/c-advertising-analytics/c-adanalytics-workflow/aa-report-ad-data-an.md) in Workspace vereinfacht die Analyse.
+Indem Sie die Daten aus diesen Suchmaschinen in Adobe Analytics zusammenführen, können Sie dieselben Daten mithilfe von Analysis Workspace analysieren. Eine neue Vorlage [Paid Search Performance](/help/integrate/c-advertising-analytics/c-adanalytics-workflow/aa-report-ad-data-an.md) in Workspace erleichtert diese Analyse.
 
 ![](assets/aa_aw.png)
 
 Diese Integration richtet sich an die folgenden Zielgruppen:
 
-* Der **Analyst** der Leistungsberichte für den Paid Search-Marketing-Experten sammeln muss.
-* Der **Paid Search-**), der Antworten auf diese Fragen sucht: Wie viel Traffic sende ich auf unsere Website und konvertieren Kunden? Was sind meine kosteneffizienten Werbekampagnen?
+* Der **Analyst**, der Leistungsberichte für den Paid Search-Marketing-Experten erfassen muss.
+* Der **Paid Search-Marketing-Experte**, der Antworten auf folgende Fragen sucht: Wie viel Traffic sende ich auf unsere Website und konvertieren Kunden? Was sind meine kosteneffizienten Werbekampagnen?
 
 
 ## Voraussetzungen {#prerequisites}
 
 * Advertising Analytics ist nur für Adobe Analytics [Select](https://www.adobe.com/de/data-analytics-cloud/analytics/select.html), [Prime](https://www.adobe.com/de/data-analytics-cloud/analytics/prime.html) und [Ultimate](https://www.adobe.com/de/data-analytics-cloud/analytics/ultimate.html) SKUs verfügbar.
 * Diese Funktion ist für Kunden verfügbar, die Adobe Advertising nicht verwenden.
-* Sie müssen ein Adobe Analytics-Administrator sein, um Zugriff auf Advertising Analytics zu erhalten, oder zu einem Produktprofil gehören, dem Zugriff [&#x200B; Advertising Analytics &#x200B;](/help/integrate/c-advertising-analytics/overview.md#permissions) wurde.
-* Für jede Report Suite, in der Sie Google Ads- oder Microsoft Advertising-Suchdaten anzeigen möchten, müssen Sie [diese Report Suites für Advertising Analytics aktivieren](/help/integrate/c-advertising-analytics/c-adanalytics-workflow/aa-provision-rs.md) ( **[!UICONTROL Admin]** > **[!UICONTROL Einstellungen bearbeiten]** > **[!UICONTROL Advertising Analytics-Konfiguration]**).
+* Sie müssen Adobe Analytics-Administrator sein, um Zugriff auf Advertising Analytics zu erhalten, oder zu einem Produktprofil gehören, dem [Zugriff](/help/integrate/c-advertising-analytics/overview.md#permissions) auf Advertising Analytics gewährt wurde.
+* Für jede Report Suite, in der Sie Google-Anzeigen oder Microsoft Advertising-Suchdaten anzeigen möchten, müssen Sie [diese Report Suites für Advertising Analytics aktivieren](/help/integrate/c-advertising-analytics/c-adanalytics-workflow/aa-provision-rs.md) ( **[!UICONTROL Admin]** > **[!UICONTROL Einstellungen bearbeiten]** > **[!UICONTROL Advertising Analytics-Konfiguration]**).
 * Sie benötigen Anmeldedaten für einen Benutzer mit Bearbeitungsberechtigungen für die Suchkonten, die Sie in Adobe Analytics integrieren möchten, z. B. eine Google-Konto-ID und ein Kennwort.
-* Im Fall von Microsoft Advertising benötigen Sie auch die [[!UICONTROL Konto-ID] und [!UICONTROL Manager-Konto-ID]](c-adanalytics-workflow/aa-locate-account-id.md).
+* Im Fall von Microsoft Advertising benötigen Sie auch die [[!UICONTROL Konto-ID] und die [!UICONTROL Manager-Konto-ID]](c-adanalytics-workflow/aa-locate-account-id.md).
 
 ## Advertising Analytics-Berechtigungen {#permissions}
 
@@ -77,8 +75,8 @@ Analytics verfügt über zwei Berechtigungen, die Analytics-Administrierenden au
 
 | Berechtigung | Definition | Berechtigung erteilen, wenn Sie bei Adobe CX Enterprise angemeldet sind |
 | --- | --- | --- |
-| Advertising Analytics-Verwaltung | Ermöglicht Benutzenden das Einrichten/Bearbeiten/Anzeigen von Werbesuchkonten. | Melden Sie sich bei [adminconsole.adobe.com](https://adminconsole.adobe.com) > [!UICONTROL Produkte] > [!UICONTROL Adobe Analytics] > [!UICONTROL Produktprofil] > [!UICONTROL Berechtigungen] Registerkarte > [!UICONTROL Analytics-Tools] > [!UICONTROL Advertising Analytics Management] |
-| Advertising Analytics-Konfiguration | Ermöglicht Benutzenden die Konfiguration von Report Suites, die für Advertising Analytics bereitgestellt werden sollen. | Melden Sie sich bei [adminconsole.adobe.com](https://adminconsole.adobe.com) > [!UICONTROL Produkte] > [!UICONTROL Adobe Analytics] > [!UICONTROL Produktprofil] > [!UICONTROL Berechtigungen] Registerkarte > [!UICONTROL Analytics-Tools] > [!UICONTROL Advertising Analytics Configuration] |
+| Advertising Analytics-Verwaltung | Ermöglicht Benutzenden das Einrichten/Bearbeiten/Anzeigen von Werbesuchkonten. | Melden Sie sich bei [adminconsole.adobe.com](https://adminconsole.adobe.com) > [!UICONTROL Produkte] > [!UICONTROL Adobe Analytics] > [!UICONTROL Produktprofil] > [!UICONTROL Registerkarte „Berechtigungen“] > [!UICONTROL Analytics-Tools] > [!UICONTROL Advertising Analytics-Verwaltung] an |
+| Advertising Analytics-Konfiguration | Ermöglicht Benutzenden die Konfiguration von Report Suites, die für Advertising Analytics bereitgestellt werden sollen. | Melden Sie sich bei [adminconsole.adobe.com](https://adminconsole.adobe.com) > [!UICONTROL Produkte] > [!UICONTROL Adobe Analytics] > [!UICONTROL Produktprofil] > [!UICONTROL Registerkarte „Berechtigungen]&quot; > [!UICONTROL Analytics-Tools] > [!UICONTROL Advertising Analytics-Konfiguration] an |
 
 ## Dimensionen und Metriken in Advertising Analytics {#dimensions-metrics}
 
@@ -94,15 +92,15 @@ Advertising Analytics fügt die folgenden Dimensionen und Metriken zu Analysis W
 
 | Name der Klassifizierung (Dimension) | Definition |
 | --- | --- |
-| **[!UICONTROL Keyword MatchType (AMO-ID)]** | Der Übereinstimmungstyp des Keywords. Werte sind normalerweise entweder breit, Phrase, exakt oder kein Wert, wenn der Anzeigetyp keinen Übereinstimmungstyp hat. |
+| **[!UICONTROL Übereinstimmungstyp der Schlüsselwörter (AMO-ID)]** | Der Übereinstimmungstyp des Keywords. Werte sind normalerweise entweder breit, Phrase, exakt oder kein Wert, wenn der Anzeigetyp keinen Übereinstimmungstyp hat. |
 | **[!UICONTROL Anzeigenplattform (AMO-ID)]** | Der Name der Suchmaschine. Werte können &quot;Google AdWords“ oder &quot;Microsoft Bing Ads“ sein. |
 | **[!UICONTROL Konto (AMO-ID)]** | Der Name des Suchmaschinenkontos, das verfolgt wird. |
-| **[!UICONTROL Campaign (AMO-ID)]** | Der Name der Kampagne in Ihrem Suchmaschinenkonto. |
+| **[!UICONTROL Kampagne (AMO-ID)]** | Der Name der Kampagne in Ihrem Suchmaschinenkonto. |
 | **[!UICONTROL Anzeigengruppe (AMO-ID)]** | Der Name der Anzeigengruppe in Ihren Suchmaschinenkampagnen. |
 | **[!UICONTROL Anzeige (AMO-ID)]** | Der Anzeigentitel + die Anzeigenbeschreibung, die in Ihrer Anzeige verwendet wird. |
 | **[!UICONTROL Keyword (AMO-ID)]** | Der Keyword-Wert aus Ihrem Suchmaschinenkonto. |
 | **[!UICONTROL Übereinstimmungstyp (AMO-ID)]** | Der Ihrem Keyword zugewiesene Typ der Keyword-Übereinstimmung. Werte sind normalerweise entweder breit, Phrase, exakt oder kein Wert, wenn der Anzeigetyp keinen Übereinstimmungstyp hat. |
-| **[!UICONTROL Ad Type (AMO ID)]** | Der Typ der verarbeiteten Anzeige, normalerweise „Textanzeige“. |
+| **[!UICONTROL Anzeigentyp (AMO-ID)]** | Der Typ der ausgelieferten Anzeige, normalerweise „Textanzeige“. |
 | **[!UICONTROL Anzeigentitel (AMO-ID)]** | Das in Ihrer Anzeige verwendete Titelobjekt. |
 | **[!UICONTROL Anzeigenbeschreibung (AMO-ID)]** | Das in Ihrer Anzeige verwendete Anzeigenbeschreibungsobjekt. |
 | **[!UICONTROL Anzeige-URL (AMO-ID)]** | Das in Ihrer Anzeige verwendete URL-Objekt für die Anzeigenanzeige. |
@@ -117,7 +115,7 @@ Advertising Analytics fügt die folgenden Dimensionen und Metriken zu Analysis W
 
 >[!IMPORTANT]
 >
->Bei den von Advertising Analytics bereitgestellten Metriken (siehe unten) handelt es sich um Zusammenfassungsdaten aus den Suchmaschinen. Sie sind nicht mit den Analytics-Besucherprofilen verbunden. Sie sind nur mit der AMO-ID-Variablen und den zugehörigen Classification-Dimensionen verknüpft. Daher sollten sie nicht von anderen Dimensionen/Segmenten gemeldet werden als denjenigen, die auf den AMO ID-Dimensionen basieren. Andernfalls zeigt Analytics Nullen für die Daten an. Sie können sie in berechnete Metriken mit anderen Metriken einbeziehen. Diese berechneten Metriken sollten jedoch auch nur nach den AMO-ID-Dimensionen aufgeschlüsselt werden.
+>Bei den von Advertising Analytics bereitgestellten Metriken (siehe unten) handelt es sich um Zusammenfassungsdaten aus den Suchmaschinen. Sie sind nicht mit den Analytics-Besucherprofilen verbunden. Sie sind nur mit der AMO-ID-Variablen und den zugehörigen Klassifizierungsdimensionen verknüpft. Daher sollten sie nicht von anderen Dimensionen/Segmenten gemeldet werden als denjenigen, die auf den AMO ID-Dimensionen basieren. Andernfalls zeigt Analytics Nullen für die Daten an. Sie können sie in berechnete Metriken mit anderen Metriken einbeziehen. Diese berechneten Metriken sollten jedoch auch nur nach den AMO-ID-Dimensionen aufgeschlüsselt werden.
 >
 >Diese Metriken werden täglich aus Datenquellen bezogen, sodass sie keine Daten für den aktuellen Tag enthalten. Sie sollten auch nicht mit einer Granularität berichtet werden, die niedriger als täglich ist.
 >

@@ -39,7 +39,7 @@ ht-degree: 9%
 ---
 # Ausführen einer Beitragsanalyse
 
-[Die Beitragsanalyse ist ein intensiver maschineller Lernprozess, der helfen soll, Aspekte zu erkennen, die zu einer in Adobe Analytics festgestellten Anomalie mit beigetragen haben. &#x200B;](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis) Damit soll Benutzenden geholfen werden, lohnenswerte Bereiche oder Gelegenheiten für weitere Analysen viel schneller zu identifizieren.
+[Die Beitragsanalyse ist ein intensiver maschineller Lernprozess, der helfen soll, Aspekte zu erkennen, die zu einer in Adobe Analytics festgestellten Anomalie mit beigetragen haben. ](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis) Damit soll Benutzenden geholfen werden, lohnenswerte Bereiche oder Gelegenheiten für weitere Analysen viel schneller zu identifizieren.
 
 >[!NOTE]
 >
@@ -49,41 +49,41 @@ Die Schritte zum Ausführen der Beitragsanalyse sind:
 
 1. Aufrufen der Beitragsanalyse in einem Projekt
 
-   ![Ausführen der Beitragsanalyse](assets/run-contribution-analysis.png)
+   ![Beitragsanalyse ausführen](assets/run-contribution-analysis.png)
 
-   1. Wählen Sie in einer Linienvisualisierung, die auf einer Freiformtabelle mit täglicher Granularität basiert, einen Anomalie-Datenpunkt aus. Wählen Sie im Popup die Option **[!UICONTROL Analysieren]** aus.
-   1. Wählen Sie in einer Freiformtabelle mit täglicher Granularität im Kontextmenü in einer beliebigen Zeile die Option **[!UICONTROL Beitragsanalyse ausführen]** aus. Sie können die Analyse auch für Zeilen ausführen, die keine Anomalie anzeigen.
+   1. Wählen Sie in einer Linienvisualisierung, die auf einer Freiformtabelle mit täglicher Granularität basiert, einen Anomalie-Datenpunkt aus. Wählen Sie im Popup **[!UICONTROL Analysieren]** aus.
+   1. Wählen Sie in einer Freiformtabelle mit täglicher Granularität im Kontextmenü in einer beliebigen Zeile **[!UICONTROL Beitragsanalyse ausführen]** aus. Sie können die Analyse auch für Zeilen ausführen, die keine Anomalie anzeigen.
    1. In einer Freiformtabelle mit täglicher Granularität in einer Zeile, die eine Anomalie anzeigt:
-      1. Wählen Sie die ◥ aus.
-      1. Wählen Sie im Dialogfeld ![Warnhinweis](/help/assets/icons/Alert.svg) **[!UICONTROL Anomalie]**) die Option **[!UICONTROL Beitragsanalyse öffnen]**.
+      1. Der Indikator ◥ wird in Select angezeigt.
+      1. Wählen Sie im Dialogfeld ![Warnhinweis](/help/assets/icons/Alert.svg) **[!UICONTROL Anomalie erkannt]** **[!UICONTROL Beitragsanalyse öffnen]** aus.
 
 
 
-1. (Optional) Sie können den Umfang der Analyse einschränken (und somit die Analyse beschleunigen), indem Sie [Dimensionen ausschließen](#exclude-dimensions).
+1. (Optional) Sie können den Umfang der Analyse einschränken (und somit beschleunigen), indem Sie [Dimensionen ausschließen](#exclude-dimensions).
 
-   ![Ausschließen von Dimensionen aus der Beitragsanalyse](assets/excluding-dimensions.png)
+   ![Ausschließen von Dimensionen von der Beitragsanalyse](assets/excluding-dimensions.png)
 
-1. Wählen **[!UICONTROL Beitragsanalyse ausführen]** aus.
+1. Select **[!UICONTROL Beitragsanalyse ausführen]**.
 
-1. Warten Sie, während die Beitragsanalyse verarbeitet wird. Die Verarbeitung kann je nach Größe der Report Suite und der Anzahl der Dimensionen erheblich dauern. Die Beitragsanalyse führt eine Analyse der wichtigsten 50.000 Elemente pro Dimension durch. Sie werden auch über die Anzahl der verbleibenden [Beitragsanalyse-Token](anomaly-detection.md#contribution-analysis-tokens) benachrichtigt.
+1. Warten Sie, während die Beitragsanalyse verarbeitet wird. Die Verarbeitung kann je nach Größe der Report Suite und der Anzahl der Dimensionen erheblich dauern. Die Beitragsanalyse führt eine Analyse der wichtigsten 50.000 Elemente pro Dimension durch. Sie werden auch über die Anzahl der [verbleibenden Beitragsanalyse-Token](anomaly-detection.md#contribution-analysis-tokens) benachrichtigt.
 
    ![Beitragsanalyse wird ausgeführt](assets/contribution-analysis-executing.png)
 
-1. Analysis Workspace lädt ein neues **[!UICONTROL Beitragsanalyse]**-Bedienfeld direkt in diesem Projekt.
+1. Analysis Workspace lädt ein neues Bedienfeld **[!UICONTROL Beitragsanalyse]** direkt in dieses Projekt.
 
-   ![Bedienfeld Beitragsanalyse](assets/contribution-analysis.png)
+   ![Bedienfeld für die Beitragsanalyse](assets/contribution-analysis.png)
 
-   * Visualisierung [Zusammenfassungszahl](/help/analyze/analysis-workspace/visualizations/summary-number-change.md).
-   * Eine monatliche Trend[Linien](/help/analyze/analysis-workspace/visualizations/line.md)Visualisierung.
-   * Eine **[!UICONTROL Top-Elemente]**&#x200B;[Freiformtabelle), &#x200B;](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md) anzeigt, welche Top-Elemente zu dieser Anomalie beitragen, sortiert nach [Beitragsbewertung](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis). Die zusätzlichen Spalten zeigen die betreffende Metrik und eine **[!UICONTROL Unique Visitors]**-Metrik zur Bereitstellung des Kontexts.
+   * Eine [Visualisierung der Zusammenfassungszahl](/help/analyze/analysis-workspace/visualizations/summary-number-change.md).
+   * Eine monatliche Trend-Visualisierung mit [Linien](/help/analyze/analysis-workspace/visualizations/line.md).
+   * Eine **[!UICONTROL Top-Elemente]**-[Freiformtabelle](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md), die anzeigt, welche Top-Elemente zu dieser Anomalie beitragen, sortiert nach [Beitragsbewertung](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis). In den zusätzlichen Spalten werden die betreffende Metrik und eine **[!UICONTROL Unique Visitors]**-Metrik zur Bereitstellung des Kontexts angezeigt.
 
-   * Die **[!UICONTROL Generierte Segmente (Cluster der obersten Elemente]** [Freiformtabelle) &#x200B;](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md) Zuordnungen der obersten Elemente basierend auf dem Beitragswert, Anomalievorfällen und dem Gesamtprozentsatz, der zur anormalen Metrik beiträgt. Diese Zuordnung wird dann als Zielgruppensegment (Beitragssegment 1, Beitragssegment 2 usw.) erfasst. Wählen Sie ![Info](/help/assets/icons/Info.svg) aus, um die Segmentdefinition anzuzeigen, einschließlich der Elemente, aus denen die Segmente am häufigsten bestehen:
+   * Die **[!UICONTROL generierten Segmente (Cluster der obersten Elemente)]** [Freiformtabelle](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md) identifiziert Verknüpfungen der obersten Elemente basierend auf dem Beitragswert, den Anomalievorfällen und dem Gesamtprozentsatz, der zur anormalen Metrik beiträgt. Diese Zuordnung wird dann als Zielgruppensegment (Beitragssegment 1, Beitragssegment 2 usw.) erfasst. Select ![Info](/help/assets/icons/Info.svg), um die Segmentdefinition anzuzeigen, einschließlich der Top-Elemente, aus denen die Segmente bestehen:
 
 
 1. Da die Beitragsanalyse jetzt Teil von Analysis Workspace ist, können Sie eine Reihe seiner Funktionen aus einem Freiformtabellen-Kontextmenü nutzen, um Ihre Analyse noch aussagekräftiger zu gestalten, z. B.:
 
-   * [Schlüsseln Sie jedes Dimensionselement nach einer anderen Dimension auf](/help/analyze/analysis-workspace/components/dimensions/t-breakdown-fa.md)
-   * [Trending einer oder mehrerer Zeilen](/help/analyze/analysis-workspace/home.md#section_34930C967C104C2B9092BA8DCF2BF81A)
+   * [Aufschlüsselung der einzelnen Dimensionselemente nach einer anderen Dimension](/help/analyze/analysis-workspace/components/dimensions/t-breakdown-fa.md)
+   * [Trending für eine oder mehrere Zeilen](/help/analyze/analysis-workspace/home.md#section_34930C967C104C2B9092BA8DCF2BF81A)
    * [Neue Visualisierungen hinzufügen](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md)
    * [Warnhinweise erstellen](/help/components/alerts/alerts-overview.md)
    * [Erstellen oder vergleichen Sie Segmente.](/help/analyze/analysis-workspace/c-panels/c-segment-comparison/segment-comparison.md)
@@ -101,11 +101,11 @@ So verwalten Sie die ausgeschlossene Dimension:
 
 * Ziehen Sie unerwünschte Dimensionen in das Bedienfeld **[!UICONTROL Ausgeschlossene Dimensionen]** und speichern Sie dann die Liste, indem Sie auf **[!UICONTROL Als Standard festlegen]** klicken.
 
-* Wählen Sie **[!UICONTROL Alle löschen]**, um von vorne zu beginnen.
+* Select **[!UICONTROL Alle löschen]**, um von vorne zu beginnen.
 
-* Wählen Sie ![Dimensionen](/help/assets/icons/Dimensions.svg) aus, um ein Kontextmenü anzuzeigen, und verwenden Sie ![CrossSize400](/help/assets/icons/CrossSize400.svg), um ausgewählte ausgeschlossene Dimensionen aus der Liste zu entfernen.
+* Select ![Dimensionen](/help/assets/icons/Dimensions.svg), um ein Kontextmenü anzuzeigen, und mit ![CrossSize400](/help/assets/icons/CrossSize400.svg) ausgewählte ausgeschlossene Dimensionen aus der Liste entfernen.
 
   ![](assets/excluded-dimensions-list.png)
 
-Nachdem Sie auszuschließende Dimensionen geändert haben, wählen Sie erneut **[!UICONTROL Beitragsanalyse]**.
+Nachdem Sie auszuschließende Dimensionen geändert haben, wählen Sie **[!UICONTROL Beitragsanalyse erneut ausführen]**.
 
