@@ -17,11 +17,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
 workflow-type: tm+mt
-source-wordcount: 251
+source-wordcount: '251'
 ht-degree: 39%
-
 ---
-
 # Erstellen eines Berichts für eine Data Warehouse-Anfrage
 
 Beim Erstellen einer Data Warehouse-Anfrage stehen verschiedene Konfigurationsoptionen zur Verfügung. Die folgenden Informationen beschreiben, wie Sie einen Bericht für die Anfrage erstellen.
@@ -34,15 +32,15 @@ So erstellen Sie einen Bericht für eine Data Warehouse-Anfrage:
 
    Weitere Informationen finden Sie unter [Erstellen einer Data Warehouse-Anfrage](/help/export/data-warehouse/create-request/t-dw-create-request.md).
 
-1. Wählen Sie auf der Seite Neue Data Warehouse-Anfrage die [!UICONTROL **Bericht erstellen**] aus.
+1. Wählen Sie auf der Seite Neue Data Warehouse-Anfrage die Registerkarte [!UICONTROL **Bericht erstellen**] aus.
 
-   ![Registerkarte Bericht erstellen](assets/build-report.png)
+   ![Registerkarte „Bericht erstellen“](assets/build-report.png)
 
 1. Wählen Sie oben links die Report Suite aus, die Sie beim Erstellen Ihres Data Warehouse-Berichts verwenden möchten.
 
    Nicht alle in Segment Builder erstellten Segmente sind mit Data Warehouse kompatibel. Wenn Sie eine Virtual Report Suite auswählen, die inkompatible Segmente enthält, wird ein Fehler angezeigt.
 
-   Die in einem Data Warehouse-Segment unterstützten Segmentstrukturen und Dimensionen finden Sie unter [Segmentkompatibilität mit Data Warehouse](/help/export/data-warehouse/segment-compatibility.md).
+   Die Segmentstrukturen und -dimensionen, die in einem Data Warehouse-Segment unterstützt werden, finden Sie unter [Segmentkompatibilität mit Data Warehouse](/help/export/data-warehouse/segment-compatibility.md).
 
 1. Ziehen Sie beliebige Segmente, Metriken und Dimensionen in den Builder. Der von Ihnen erstellte Bericht bestimmt, welche Daten in der Data Warehouse-Anfrage enthalten sind.
 

@@ -33,16 +33,14 @@ topic_v2:
     internal-label: Reporting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 259
+source-wordcount: '259'
 ht-degree: 22%
-
 ---
-
 # Echtzeitberichte
 
 {{legacy-arb}}
 
-Zeigt den Webseitentraffic an und sortiert Seitenansichten in Echtzeit nach Rangfolge, sodass Sie die Trends auf Ihrer Website schneller verstehen können.
+Zeigt den Traffic auf Web-Seiten an und ordnet Seitenansichten in Echtzeit nach Rang, sodass Sie schneller verstehen können, was auf Ihrer Site im Trend liegt.
 
 Für das Echtzeit-Reporting verwendet Analytics hochfrequente Metriken und Site-Analysen, um Traffic und Seitenansichts-Trends von dynamischen Nachrichten- und Einzelhandels-Websites visuell zu melden. Echtzeit versteht Trends in Ihren Daten von Minute zu Minute, innerhalb von Sekunden nach der Erfassung. Es erfasst und streamt Daten an die Benutzeroberfläche, indem es eine Echtzeit-Korrelation und ein Tracking von Inhalten sowie einige Konversionen verwendet.
 
@@ -53,8 +51,8 @@ Sie haben folgende Möglichkeiten:
 * Verwenden Sie ein benutzerdefiniertes Ereignis, ein Warenkorbereignis oder eine Instanz.
 * Anzeige von bis zu 20 Stunden historischen Echtzeitdaten.
 
-In Echtzeit werden Berechtigungen für Benutzer und Gruppen respektiert. Wenn Sie beispielsweise nicht über die erforderlichen Rechte zur Anzeige von Umsatz verfügen, können Sie keinen Echtzeitbericht anzeigen, der Umsatzdaten enthält. eVars (Konversionsmetriken) werden nicht unterstützt. Echtzeitberechtigungen sind in den [Admin Tools“ &#x200B;](/help/admin/tools/manage-rs/edit-settings/realtime/t-realtime-admin.md).
+In Echtzeit werden Berechtigungen für Benutzer und Gruppen respektiert. Wenn Sie beispielsweise nicht über die erforderlichen Rechte zur Anzeige von Umsatz verfügen, können Sie keinen Echtzeitbericht anzeigen, der Umsatzdaten enthält. eVars (Konversionsmetriken) werden nicht unterstützt. Echtzeitberechtigungen sind in den [Admin Tools](/help/admin/tools/manage-rs/edit-settings/realtime/t-realtime-admin.md) aktiviert.
 
 >[!NOTE]
 >
->[!UICONTROL Echtzeitberichte] sind nicht dasselbe wie die [Aktuelle Daten einschließen](/help/analyze/legacy-report-builder/options.md) (Datenaktualität), die zuvor veröffentlicht wurde und die die Latenz für standardmäßige Berichte reduziert hat, indem Daten angezeigt werden, bevor sie abgeschlossen sind.
+>[!UICONTROL Echtzeitberichte] sind nicht identisch mit der zuvor veröffentlichten Funktion [Aktuelle Daten einschließen](/help/analyze/legacy-report-builder/options.md) (Datenaktualität), wodurch die Latenz bei Standardberichten reduziert wurde, indem Daten angezeigt werden, bevor sie abgeschlossen sind.

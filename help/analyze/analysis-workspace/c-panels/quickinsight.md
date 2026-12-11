@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 1157
+source-wordcount: '1157'
 ht-degree: 90%
-
 ---
-
 # Bedienfeld „Quick Insights“ {#quick-insights-panel}
 
 <!-- markdownlint-disable MD034 -->
@@ -46,14 +44,14 @@ ht-degree: 90%
 >[!CONTEXTUALHELP]
 >id="workspace_quickinsights_button"
 >title="Quick Insights"
->abstract="Erstellen Sie ein Bedienfeld, um im Handumdrehen eine Freiformtabelle und eine entsprechende Visualisierung zu erstellen, um Erkenntnisse schneller zu analysieren und bereitzustellen."
+>abstract="Erstellen Sie ein Panel, um im Handumdrehen eine Freiformtabelle und eine entsprechende Visualisierung aufzubauen, damit Sie Erkenntnisse schneller analysieren und aufdecken können."
 
 <!-- markdownlint-enable MD034 -->
 
 
 >[!BEGINSHADEBOX]
 
-_In diesem Artikel wird das Bedienfeld Quick Insights in_![AdobeAnalytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics**._<br/>_Siehe [Bedienfeld Quick Insights](/help/analyze/analysis-workspace/c-panels/quickinsight.md) für die_![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics** Version dieses Artikels._
+_In diesem Artikel wird das Bedienfeld „Quick Insights“ in_ ![Adobe Analytics](/help/assets/icons/AdobeAnalytics.svg) _&#x200B;**Adobe Analytics** dokumentiert._<br/>_Siehe [Bedienfeld „Quick Insights“](/help/analyze/analysis-workspace/c-panels/quickinsight.md) für die_ ![CustomerJourneyAnalytics](/help/assets/icons/CustomerJourneyAnalytics.svg) _&#x200B;**Customer Journey Analytics**-Version dieses Artikels._
 
 >[!ENDSHADEBOX]
 
@@ -68,7 +66,7 @@ Wenn Sie [!UICONTROL Analysis Workspace] zum ersten Mal verwenden, stellen Sie s
 * Wo werden Filter erstellt?
 * und vieles mehr.
 
-Um Ihnen bei diesen Fragen zu helfen[!UICONTROL &#x200B; nutzt „Quick Insights] einen Algorithmus, der Ihnen die beliebtesten Dimensionen, Metriken, Segmente und Datumsbereiche präsentiert, die Ihr Unternehmen verwendet. Dieser Algorithmus basiert auf der Verwendung von Datenkomponenten durch Ihr eigenes Unternehmen in [!UICONTROL Analysis Workspace]. In der Dropdown-Liste werden Dimensionen, Metriken und Segmente angezeigt, die als [!UICONTROL BELIEBT] gekennzeichnet sind, wie im Folgenden gezeigt:
+Um Ihnen bei diesen Fragen zu helfen, nutzt [!UICONTROL Quick Insights] einen Algorithmus, der Ihnen die beliebtesten Dimensionen, Metriken, Segmente und Datumsbereiche präsentiert, die Ihr Unternehmen verwendet. Dieser Algorithmus basiert auf der Verwendung von Datenkomponenten durch Ihr eigenes Unternehmen in [!UICONTROL Analysis Workspace]. In der Dropdown-Liste werden Dimensionen, Metriken und Segmente angezeigt, die als [!UICONTROL BELIEBT] gekennzeichnet sind, wie im Folgenden gezeigt:
 
 ![Das Bedienfeld „Quick Insights“.](assets/popular-tag.png)
 
@@ -77,20 +75,20 @@ Um Ihnen bei diesen Fragen zu helfen[!UICONTROL &#x200B; nutzt „Quick Insights
 * Ordnungsgemäßes Erstellen einer Datentabelle und einer zugehörigen Visualisierung in [!UICONTROL Analysis Workspace].
 * Vertrautmachen mit der Terminologie und dem Vokabular für grundlegende Komponenten und Bestandteile von [!UICONTROL Analysis Workspace].
 * Ausführen einfacher Aufschlüsselungen von Dimensionen, Hinzufügen mehrerer Metriken oder Vergleichen von Segmenten in einer [!UICONTROL Freiformtabelle].
-* Ändern oder Ausprobieren verschiedener Visualisierungstypen, um das Suchwerkzeug für Ihre Analyse schnell und intuitiv zu finden.
+* Ändern Sie verschiedene Visualisierungstypen oder probieren Sie sie aus, um das passende Tool für Ihre Analyse schnell und intuitiv zu finden.
 
 ## Grundlegende Terminologie
 
-Im Folgenden finden Sie einige grundlegende Begriffe, mit denen Sie vertraut sein müssen. Jede Datentabelle besteht aus zwei oder mehr Bausteinen (Komponenten), die Sie für Ihre Daten verwenden.
+Im Folgenden finden Sie einige grundlegende Begriffe, mit denen Sie vertraut sein müssen. Jede Datentabelle besteht aus zwei oder mehr Bausteinen (Komponenten), mit denen Sie Ihre Daten-Story erzählen.
 
 | Baustein (Komponente) | Definition |
 |---|---|
-| **[!UICONTROL Dimension]** | Dimensionen sind Beschreibungen oder Eigenschaften metrischer Daten, die in einem Projekt angezeigt, aufgeschlüsselt und verglichen werden können. Es handelt sich um nicht-numerische Werte und Daten, die in Dimensionselemente aufgeschlüsselt werden. Zum Beispiel ist *Browser* oder *Seite* eine Dimension. |
+| **[!UICONTROL Dimension]** | Dimensionen sind Beschreibungen oder Eigenschaften von Metrikdaten, die in einem Projekt angezeigt, aufgeschlüsselt und verglichen werden können. Es handelt sich um nicht-numerische Werte und Datumswerte, die in Dimensionselemente aufgeschlüsselt werden. Zum Beispiel ist *Browser* oder *Seite* eine Dimension. |
 | **[!UICONTROL Dimensionselement]** | Dimensionselemente sind individuelle Werte für eine Dimension. Dimensionselemente für die Dimension „Browser“ wären zum Beispiel *Chrome*, *Firefox*, *Edge* oder andere. |
 | **[!UICONTROL Metrik]** | Metriken sind quantitative Informationen über Besucheraktivitäten wie Ansichten, Clickthroughs, Neuladungen, durchschnittliche Besuchszeit, Einheiten, Bestellungen, Umsatz usw. |
 | **[!UICONTROL Visualisierung]** | Workspace bietet [eine Reihe von Visualisierungen](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md), um visuelle Darstellungen Ihrer Daten zu erstellen. Zum Beispiel Balkendiagramme, Ringdiagramme, Histogramme, Liniendiagramme, Karten, Streudiagramme und andere. |
 | **[!UICONTROL Dimensionsaufschlüsselung]** | Mit einer Dimensionsaufschlüsselung können Sie eine Dimension nach anderen Dimensionen aufschlüsseln. Sie können beispielsweise die US-Bundesstaaten nach Mobilgeräten aufschlüsseln, um die Besuche durch Mobilgeräte pro Bundesstaat zu erhalten. Oder Sie können Mobilgeräte nach Mobilgerätetypen, Regionen, internen Kampagnen und mehr aufschlüsseln. |
-| **[!UICONTROL Segmente]** | Mit Segmenten können Besucherteilmengen anhand von Merkmalen oder Website-Interaktionen identifiziert werden. Zum Beispiel können Sie [!UICONTROL Besucher]-Segmente basierend auf folgenden Merkmalen erstellen: <li>Attribute: Browser-Typ, Gerät, Anzahl der Besuche, Land, Geschlecht; oder</li><li>Interaktionen: Kampagnen, Keyword-Suche, Suchmaschine; oder</li><li>Ausstiege und Einstiege: Besuchende aus Facebook, einer definierten Landingpage, einer Referrer Domain; oder</li><li> Benutzerdefinierte Variablen: Formularfeld, definierte Kategorien, Kunden-ID. |
+| **[!UICONTROL Segmente]** | Mit Segmenten können Besucherteilmengen anhand von Merkmalen oder Website-Interaktionen identifiziert werden. Zum Beispiel können Sie [!UICONTROL Besucher]-Segmente basierend auf folgenden Merkmalen erstellen: <li>Attribute: Browser, Gerät, Anzahl der Besuche, Land, Geschlecht oder</li><li>Interaktionen: Kampagnen, Keyword-Suche, Suchmaschine; oder</li><li>Ausstiege und Einstiege: Besuchende von Facebook, einer definierten Landingpage, einer Referrer-Domain oder</li><li> Benutzerdefinierte Variablen: Formularfeld, definierte Kategorien, Kunden-ID. |
 
 ## Verwenden
 
@@ -107,7 +105,7 @@ So verwenden Sie ein Bedienfeld **[!UICONTROL Quick Insights]**:
 
 ### Panel-Eingabe
 
-Wählen Sie die gewünschten Bausteine aus:
+Wählen Sie die Bausteine aus:
 
 * **[!UICONTROL Analysieren]**: Zum Festlegen einer Dimension (orange)
 * **[!UICONTROL Nach]**: Zum Festlegen einer Metrik (grün)
@@ -120,9 +118,9 @@ Sie müssen mindestens eine Dimension und eine Metrik auswählen, damit die Visu
 
 Sie haben drei Möglichkeiten, um die Bausteine festzulegen:
 
-* Ziehen Sie Komponenten aus dem linken Bedienfeld und legen Sie sie ab.
-* Beginnen Sie mit der Eingabe in eines der Bausteinfelder. Wenn eine Eingabe gefunden wird, wird das Bausteinfeld automatisch mit möglichen Werten aufgefüllt.
-* Geben Sie eine Dropdown-Liste für Bausteine an (z. B **[!UICONTROL &quot;]**&quot; in **[!UICONTROL Analyze]**) und suchen Sie in der Liste der möglichen Werte (mit ![ChevronRight](/help/assets/icons/ChevronRight.svg)) nach dem gewünschten Wert (z. B. **[!UICONTROL Länder-Code]**).
+* Ziehen Sie Komponenten per Drag-and-Drop aus dem linken Panel und legen Sie sie dort ab.
+* Beginnen Sie mit der Eingabe in eines der Felder für Bausteine. Wenn eine Eingabe gefunden wird, wird das Bausteinfeld automatisch mit möglichen Werten aufgefüllt.
+* Geben Sie eine Dropdown-Liste für Bausteine an (z. B. **[!UICONTROL Land]** in **[!UICONTROL Analysieren]**) und suchen Sie in der Liste der möglichen Werte (mit ![ChevronRight](/help/assets/icons/ChevronRight.svg)) nach dem gewünschten Wert (z. B. **[!UICONTROL Länder-Code]**).
 
 Wählen Sie **[!UICONTROL Löschen]** aus, um alle Eingabefelder zu löschen.
 
@@ -159,7 +157,7 @@ Weitere nützliche Hinweise werden im [!UICONTROL Quick Insights Builder] angeze
 
   * **[!UICONTROL Filtern nach]**: Sie können bis zu zwei weitere Segmente hinzufügen. Sie können beispielsweise „Buchungen“ als Segment hinzufügen und dieses Segment mit den von Ihnen verglichenen Segmenten für Personen, die häufig fliegen, und Personen, die zum ersten Mal fliegen, kombinieren. Siehe ➏, ➐ und ➑.
 
-  * Am: Sie können den Datumsbereich festlegen. Siehe ➒.
+  * Ein: Sie können den Datumsbereich angeben. Siehe ➒.
 
 ## Bekannte Einschränkungen
 

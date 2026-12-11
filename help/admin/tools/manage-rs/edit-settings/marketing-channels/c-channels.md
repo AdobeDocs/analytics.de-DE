@@ -1,5 +1,5 @@
 ---
-description: Fügen Sie im Marketing-Kanal-Manager Marketingkanäle hinzu oder aktivieren Sie sie. Für Report Suites ohne Marketing-Kanäle können Sie bei einer automatischen Einrichtung mehrere Kanäle und die zugehörigen Regeln erstellen. Sie können vordefinierte Kanäle nach Bedarf bearbeiten oder eigene Kanäle erstellen (bis zu insgesamt 25).
+description: Fügen Sie im Marketing-Kanal-Manager Marketing-Kanäle hinzu oder aktivieren Sie sie. Für Report Suites ohne Marketing-Kanäle können Sie bei einer automatischen Einrichtung mehrere Kanäle und die zugehörigen Regeln erstellen. Sie können vordefinierte Kanäle nach Bedarf bearbeiten oder eigene Kanäle erstellen (bis zu insgesamt 25).
 subtopic: Marketing channels
 title: Marketing-Kanäle verwalten
 feature: Marketing Channels
@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 746
+source-wordcount: '746'
 ht-degree: 65%
-
 ---
-
 # Marketing-Kanäle verwalten
 
 >[!NOTE]
@@ -44,9 +42,9 @@ ht-degree: 65%
 
 **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL Report Suites]** > **[!UICONTROL Einstellungen bearbeiten]** > **[!UICONTROL Marketing-Kanäle]** > **[!UICONTROL Marketing-Kanal-Manager]**.
 
-Fügen Sie im Marketing-Kanal-Manager Marketingkanäle hinzu oder aktivieren Sie sie. Für Report Suites ohne Marketing-Kanäle können Sie bei einer automatischen Einrichtung mehrere Kanäle und die zugehörigen Regeln erstellen. Sie können vordefinierte Kanäle nach Bedarf bearbeiten oder eigene Kanäle erstellen (bis zu insgesamt 25).
+Fügen Sie im Marketing-Kanal-Manager Marketing-Kanäle hinzu oder aktivieren Sie sie. Für Report Suites ohne Marketing-Kanäle können Sie bei einer automatischen Einrichtung mehrere Kanäle und die zugehörigen Regeln erstellen. Sie können vordefinierte Kanäle nach Bedarf bearbeiten oder eigene Kanäle erstellen (bis zu insgesamt 25).
 
-Das Hinzufügen von Kanälen zur [!UICONTROL Marketing]Kanal-Seite erfolgt unabhängig von der Erstellung von Regeln auf der [Marketing-Kanal-](/help/admin/tools/manage-rs/edit-settings/marketing-channels/mc-proc-rules.md). Sie verknüpfen Regeln mit Kanälen beim Erstellen der Regel.
+Das Hinzufügen von Kanälen zur Seite [!UICONTROL Marketing-Kanäle] erfolgt unabhängig von der Erstellung von Regeln auf der Seite [Marketing-Kanal-Verarbeitungsregeln](/help/admin/tools/manage-rs/edit-settings/marketing-channels/mc-proc-rules.md). Sie verknüpfen Regeln mit Kanälen beim Erstellen der Regel.
 
 Im Folgenden finden Sie Richtlinien zum Erstellen von Kanälen:
 
@@ -67,7 +65,7 @@ Fügen Sie im Marketing-Kanal-Manager Marketing-Kanäle hinzu.
 
 >[!NOTE]
 >
->Ein Kanal kann nicht gelöscht werden. Wenn Sie einen Kanal nicht verwenden möchten, können Sie ihn deaktivieren oder umbenennen oder ihn zur späteren Verwendung aufbewahren.
+>Ein Kanal kann nicht gelöscht werden. Wenn Sie einen Kanal nicht verwenden möchten, können Sie ihn deaktivieren oder umbenennen und so für eine spätere Verwendung beibehalten.
 
 1. Klicken Sie auf **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL Report Suites]**.
 1. Wählen Sie im [!UICONTROL Report Suite Manager] die Report Suite aus.
@@ -97,13 +95,13 @@ Es gibt verschiedene Einstellungen, die für jeden Kanal auf der Seite [!UICONTR
 |--- |--- |
 | Aktiviert | Aktiviert oder deaktiviert diesen Marketing-Kanal. |
 | Kanalname | Der Anzeigename des Marketing-Kanals. |
-| Last Touch-Kanal außer Kraft setzen | Hier können Sie auswählen, ob ein vorhandener, persistenter Letztkontakt-Kanal mit dem ausgewählten Kanal überschrieben werden soll. Wenn Sie dieses Kontrollkästchen aktivieren, überschreibt jeder Kanal (einschließlich „Direkt“ und „Intern„) einen vorhandenen Letztkontakt-Kanal. Dies führt dazu, dass Konversionen den falschen Kanälen gutgeschrieben werden. Beispielsweise kann diese Option sicherstellen, dass der Direktkanal keine Konversionsgutschrift erhält, wenn der Benutzer zuvor über den Kanal für die natürliche Suche akquiriert wurde. |
+| Last Touch-Kanal außer Kraft setzen | Hier können Sie auswählen, ob ein vorhandener, persistenter Letztkontakt-Kanal mit dem ausgewählten Kanal überschrieben werden soll. Wenn Sie dieses Kontrollkästchen aktivieren, überschreibt jeder Kanal (einschließlich „Direkt“ und „Intern„) einen vorhandenen Letztkontakt-Kanal. Dies führt dazu, dass eine Konversion einem Kanal gutgeschrieben wird, der diese Gutschrift möglicherweise nicht verdient. Beispielsweise kann diese Option sicherstellen, dass der Direktkanal keine Konversionsgutschrift erhält, wenn der Benutzer zuvor über den Kanal für die natürliche Suche akquiriert wurde. |
 | Kanalaufschlüsselung | Ermöglicht die Unterteilung eines Kanals anhand dieses Werts. Sie können mögliche Kanalunterteilungen (Sub-Kanäle) bei der Erstellung von [Marketing-Kanalklassifizierungen](/help/admin/tools/manage-rs/edit-settings/marketing-channels/classifications-mchannel.md) hinzufügen. |
-| Typ | Gibt an, wie der Benutzer zu Ihrer Site gekommen ist. Sie können „Online“ oder „Offline“ auswählen. Verwenden Sie Online-Kanäle für Besucher, die über eine Suchmaschine oder E-Mail-Kampagne kommen. Offline-Kanäle gelten für Besucher, die Ihre Website durch Zeitungs-Coupons oder Zeitschriftenanzeigen gefunden haben. Offline-Kanäle beinhalten in der Regel Daten, die über Berichterstellungs-Data Sources importiert wurden. Siehe [Data Sources](/help/import/data-sources/overview.md). Weitere Informationen finden Sie unter [Hinzufügen von Offline-Daten](/help/components/c-marketing-channels/c-getting-started-mchannel.md). |
+| Typ | Gibt an, wie der Benutzer zu Ihrer Site gekommen ist. Sie können „Online“ oder „Offline“ auswählen. Verwenden Sie Online-Kanäle für Besucher, die über eine Suchmaschine oder E-Mail-Kampagne kommen. Offline-Kanäle gelten für Besucher, die Ihre Website durch Zeitungs-Coupons oder Zeitschriftenanzeigen gefunden haben. Offline-Kanäle beinhalten in der Regel Daten, die über Reporting-Data Sources importiert wurden. Siehe [Data Sources](/help/import/data-sources/overview.md). Weitere Informationen finden Sie unter [Hinzufügen von Offline-Daten](/help/components/c-marketing-channels/c-getting-started-mchannel.md). |
 
 ### Überschreiben von Best Practices
 
-Es empfiehlt sich, die Option zum Außerkraftsetzen des Letztkontakts für die Kanäle „Direkt“ und „Intern“ zu deaktivieren, damit sie keine Gutschriften von anderen persistenten Letztkontakt-Kanälen (oder voneinander) erhalten.
+Es ist eine Best Practice, die Option zum Überschreiben des Letztkontakts für die Kanäle „Direkt“ und „Intern“ zu deaktivieren, damit sie keine Gutschriften von anderen persistenten Letztkontakt-Kanälen (oder voneinander) erhalten.
 
 ![](assets/int-channel2.png)
 

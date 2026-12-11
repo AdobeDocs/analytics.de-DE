@@ -1,6 +1,6 @@
 ---
 description: Data Warehouse bietet eine Funktion, mit der Sie eine Liste von Besucher-IDs extrahieren können. Bei diesen IDs handelt es sich nicht um Cookie-IDs, sondern um IDs, die Sie in einer Ihrer Konversionsvariablen erfassen. Obwohl es andere Möglichkeiten gibt, diese Informationen abzurufen, ist das folgende Beispiel eine Abkürzung zum Generieren einer Data Warehouse-Anfrage.
-title: Verwendungsfall – Extrahieren von Besucher-IDs
+title: Anwendungsfall – Extrahieren von Besucher-IDs
 feature: Admin Tools
 role: Admin
 exl-id: b1fc41af-31c7-42cd-aab7-0c659577781d
@@ -24,12 +24,10 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 399
+source-wordcount: '399'
 ht-degree: 2%
-
 ---
-
-# Verwendungsfall – Extrahieren von Besucher-IDs
+# Anwendungsfall – Extrahieren von Besucher-IDs
 
 Data Warehouse bietet eine Funktion, mit der Sie eine Liste von Besucher-IDs extrahieren können. Bei diesen IDs handelt es sich nicht um Cookie-IDs, sondern um IDs, die Sie in einer Ihrer Konversionsvariablen erfassen. Obwohl es andere Möglichkeiten gibt, diese Informationen abzurufen, ist das folgende Beispiel eine Abkürzung zum Generieren einer Data Warehouse-Anfrage.
 

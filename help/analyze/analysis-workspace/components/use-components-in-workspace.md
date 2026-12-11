@@ -102,7 +102,7 @@ Mit Metriken können Sie Datenpunkte in Analysis Workspace quantifizieren. Sie w
 
 So fügen Sie einem Projekt in Analysis Workspace eine Metrik hinzu:
 
-1. Beginnen Sie mit dem Hinzufügen einer Metrik zu Ihrem Projekt in Analysis Workspace, wie unter [Hinzufügen von Komponenten zu einem Projekt](#add-components-to-a-project) beschrieben.
+1. Beginnen Sie, Ihrem Projekt in Analysis Workspace eine Metrik hinzuzufügen, wie in [Komponenten zu einem Projekt hinzufügen](#add-components-to-a-project) beschrieben.
 
 
 
@@ -137,7 +137,7 @@ Informationen dazu, wie Sie den Segment-Ablagebereich in einem Bedienfeld verwen
 Wenn Sie einer Spalte in einer Freiformtabelle Segmente hinzufügen, werden die Segmente auf alle Inhalte in der Tabellenspalte angewendet. Sie können Segmente auch als Teil einer Fallout-Visualisierung hinzufügen.
 
 * Verwenden von Segmenten in Komponenten
-Wenn Sie Komponenten wie [berechnete Metriken](/help/components/calculated-metrics/workflow/c-build-metrics/metrics-with-segments.md), [Anmerkungen](/help/analyze/analysis-workspace/components/annotations/create-annotations.md#annotation-builder) oder sogar [Segmente](/help/components/segmentation/segmentation-workflow/seg-build.md) definieren, können Sie Segmente als Teil der Definition verwenden.
+Beim Definieren von Komponenten wie [berechneten Metriken](/help/components/calculated-metrics/workflow/c-build-metrics/metrics-with-segments.md), [Anmerkungen](/help/analyze/analysis-workspace/components/annotations/create-annotations.md#annotation-builder) oder sogar [Segmenten](/help/components/segmentation/segmentation-workflow/seg-build.md) können Sie Segmente als Teil der Definition verwenden.
 
 
 ### Hinzufügen von Datumsbereichen zu einem Projekt
@@ -167,7 +167,7 @@ Sie können den Mauszeiger über eine beliebige Komponente bewegen, um ![weitere
 Je nach Zugriffssteuerung haben Sie folgende Möglichkeiten:
 
 * Aufrufen der ![Lesezeichen](/help/assets/icons/Bookmark.svg) [!UICONTROL Datenwörterbuch]-Definition für die Komponente.
-* Greifen Sie auf ![&#x200B; Komponenten](/help/assets/icons/Edit.svg)Builder zu, in dem die Komponente definiert ist.
+* Greifen Sie auf den Komponenten-Builder ![Bearbeiten](/help/assets/icons/Edit.svg) zu, in dem die Komponente definiert ist.
 
 
 

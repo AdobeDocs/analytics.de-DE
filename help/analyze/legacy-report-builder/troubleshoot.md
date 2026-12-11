@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
 source-git-commit: 33bb8dc51fa1e0365fbf2b4ef10fd0f044f5e368
 workflow-type: tm+mt
-source-wordcount: 1471
+source-wordcount: '1471'
 ht-degree: 42%
-
 ---
-
 # Fehlerbehebung und Best Practices für Report Builder
 
 {{legacy-arb}}
@@ -41,9 +39,9 @@ In diesem Artikel werden die Fehlerbehebung und Best Practices beschrieben, mit 
 
 ## Benutzer von Report Builder 5.0 und Öffnen von 5.1-Arbeitsmappen {#section_C29898775999453FABB5FB0E098415C8}
 
-Adobe hat das Trennzeichen zwischen Dimensionen und Klassifizierungen von einem Unterstrichzeichen (_) in || geändert. Diese Änderung wirkt sich auf die Kompatibilität für Benutzer von Report Builder Version 5.0 aus, die eine Report Builder 5.1-Arbeitsmappe mit Classification-Anforderungen öffnen. Jedes Mal, wenn eine Arbeitsmappe mit einer älteren Version als v5.1 geöffnet wird, werden alle serialisierten Klassifizierungsanfragen in dieses Format konvertiert.
+Adobe hat das Trennzeichen zwischen Dimensionen und Klassifizierungen von einem Unterstrichzeichen (_) in || geändert. Diese Änderung wirkt sich auf die Kompatibilität für Benutzende von Report Builder Version 5.0 aus, die eine Report Builder 5.1-Arbeitsmappe mit Klassifizierungsanforderungen öffnen. Jedes Mal, wenn eine Arbeitsmappe mit einer älteren Version als v5.1 geöffnet wird, werden alle serialisierten Klassifizierungsanfragen in dieses Format konvertiert.
 
-Dies bringt ein Kompatibilitätsproblem beim Weiterleiten mit sich: Sobald eine Arbeitsmappe, die in Version 5.1 konvertiert wurde, an einen Benutzer mit Report Builder Version 5.0 weitergegeben wird, kann dieser Benutzer die Classification-Anforderung nicht mehr erkennen (es wird nach „_“ gesucht, aber Version 5.1 hat „||“ serialisiert).
+Dies führt zu einem Kompatibilitätsproblem in Bezug auf zukünftige Versionen: Sobald eine Arbeitsmappe in Version 5.1 konvertiert und an eine Benutzerin bzw. einen Benutzer mit Report Builder Version 5.0 weitergegeben wurde, kann dieser Benutzer die Klassifizierungsanforderung nicht mehr erkennen (es wird nach „_“ gesucht, aber Version 5.1 hat „||“ serialisiert).
 
 Außerdem bewirkt das Öffnen einer ARB Version 5.1-Arbeitsmappe mit Classification-Anforderung Folgendes:
 
@@ -55,11 +53,11 @@ Außerdem bewirkt das Öffnen einer ARB Version 5.1-Arbeitsmappe mit Classificat
 
 ## Authentifizierungsprobleme in Report Builder {#section_FD79104DF1414FE2B36591606C963DE6}
 
-Zur Erstellung von Datenanforderungen aus Report Suites durch Report Builder ist eine Authentifizierung erforderlich. Manchmal gibt es Probleme bei der Anmeldung bei Report Builder, abhängig von Ihren Einstellungen in [!DNL Analytics] oder Ihrem Netzwerk.
+Zur Erstellung von Datenanforderungen aus Report Suites durch Report Builder ist eine Authentifizierung erforderlich. Manchmal gibt es Probleme bei der Anmeldung bei Report Builder, abhängig von Ihren Einstellungen innerhalb von [!DNL Analytics] oder in Ihrem Netzwerk.
 
-* **Ungültige Unternehmensanmeldung** Dieser Fehler tritt am häufigsten auf, wenn die Unternehmensanmeldung nicht korrekt eingegeben wurde oder Probleme mit der Netzwerkaktivität auftreten. Gehen Sie folgendermaßen vor:
+* **Ungültige Unternehmensanmeldung**: Dieser Fehler tritt am häufigsten auf, wenn die Unternehmensanmeldung nicht korrekt eingegeben wurde oder Probleme mit der Netzwerkaktivität vorliegen. Gehen Sie folgendermaßen vor:
   * Überprüfen Sie die Schreibweise des Anmeldeunternehmens, um sicherzustellen, dass weder ein Tippfehler noch ein fehlerhaftes Leerzeichen auftritt.
-  * Melden Sie sich mit demselben Firmennamen bei Analytics an, um sicherzustellen, dass die Angaben korrekt sind. Wenn Sie sich mit diesen Benutzerdaten nicht anmelden können, wenden Sie sich an einen Administrator in Ihrem Unternehmen und fordern Sie die korrekten Daten an.
+  * Melden Sie sich mit demselben Anmeldeunternehmen bei Analytics an, um sicherzustellen, dass dies korrekt ist. Wenn Sie sich mit diesen Benutzerdaten nicht anmelden können, wenden Sie sich an einen Administrator in Ihrem Unternehmen und fordern Sie die korrekten Daten an.
 * **Firewall**: Report Builder verwendet die Ports 80 und 443. Stellen Sie sicher, dass diese Ports über die Firewall Ihres Unternehmens zugelassen sind. Siehe auch Interne IP-Adressen von Adobe für zusätzliche Firewall-Ausschlüsse.
 
 ## Empfehlungen für die Anforderungsoptimierung {#section_33EF919255BF46CD97105D8ACB43573F}
@@ -75,7 +73,7 @@ Durch die folgenden Faktoren kann die Anfragekomplexität erhöht und damit die 
   | Einstellung | Schnellere Leistung | Langsamere Leistung |
   |--- |--- |--- |
   | Aufschlüsselungen und Aufschlüsselungsreihenfolge | wenige | Viele |
-  |  | Beispiel: Bei einer Aufteilung von A bis Z sollte die Anzahl der Elemente für A immer niedriger sein als die Anzahl der Elemente für Z. Andernfalls kann sich die Anforderungszeit deutlich erhöhen. |  |
+  |  | Beispiel: Wenn Sie A nach Z aufschlüsseln, sollte die Anzahl der Elemente für A immer niedriger sein als die Anzahl der Elemente für Z. Andernfalls kann sich die Anfragezeit deutlich erhöhen. |  |
   | Datumsbereich | Kleiner Bereich | Weit reichender Bereich |
   | Filtern | Spezifische Filter | Bevorzugte Filter |
   | Granularität | Aggregiert | Stündlich<ul><li>Täglich</li><li>Wöchentlich</li><li>Monatlich</li><li>Quartalsweise</li><li>Jährlich</li></ul> |
@@ -85,9 +83,9 @@ Durch die folgenden Faktoren kann die Anfragekomplexität erhöht und damit die 
 
   | Geplanter Zeitpunkt | 1:00 bis 2:00 Uhr | 02:00 - 07:00 Uhr | 7:00 - 18:00 Uhr | 18:00 bis Mitternacht |
   |--- |--- |--- |--- |--- |
-  | Report Builder – Nutzung | beruhigen | Sehr beschäftigt | Client-seitige Verwendung.<br>Höhere Anzahl von Benutzern, die lokal aktualisiert werden und „Sofort senden“ anfordern<br>Überprüfen Sie außerdem, ob die API-Warteschlange gelöscht wird, wenn geplante Arbeitsmappen eine Zeitüberschreitung aufweisen. | Nicht beschäftigt |
+  | Report Builder – Nutzung | beruhigen | Sehr beschäftigt | Client-seitige Verwendung.<br>Höhere Anzahl von Benutzern, die lokal aktualisiert werden und „Sofort senden“ anfordern.<br>Überprüfen Sie außerdem, ob die API-Warteschlange gelöscht wird, wenn geplante Arbeitsmappen das Zeitlimit überschreiten. | Nicht beschäftigt |
 
-* **Zeitüberschreitungen**: Alle terminierten Berichte werden nach vier Stunden beendet. Das System versucht, eine Planung noch dreimal durchzuführen, was möglicherweise zu einem Fehler führt. (Im Allgemeinen gilt: Je größer der Datensatz, desto länger dauert seine Ausführung.) Diese sind in [!DNL Analytics] Reporting und Report Builder zu sehen:
+* **Zeitüberschreitungen**: Alle terminierten Berichte werden nach vier Stunden beendet. Das System versucht, eine Planung noch dreimal durchzuführen, was möglicherweise zu einem Fehler führt. (Im Allgemeinen gilt: Je größer der Datensatz, desto länger dauert seine Ausführung.) Diese sind in den [!DNL Analytics]-Berichten und in Report Builder zu sehen:
 
 ## Beispiele für Fehlermeldungen {#section_3DF3A1EEDAD149CB941BEABEF948A4A5}
 
@@ -98,23 +96,23 @@ Dieser Abschnitt enthält eine Beispielliste von Fehlermeldungen, die bei der Ve
 >Dies ist ein Beispiel für Fehlermeldungen und keine erschöpfende Liste. Weitere Informationen zur Behebung von Fehlern erhalten Sie von Ihrem Administrator.
 
 * **Diese Funktion kann nur auf eine geöffnete Arbeitsmappe angewendet werden.**: Wenn in Excel keine Arbeitsmappen (Kalkulationstabellen) geöffnet sind und Sie auf eines der Symbole in der Report Builder-Symbolleiste klicken, wird diese Meldung angezeigt. Darüber hinaus wird die Symbolleiste deaktiviert, bis Sie eine Arbeitsmappe öffnen. Sie können jedoch auf das Online-Hilfesymbol klicken, während die Symbolleiste noch aktiviert ist, ohne diesen Fehler zu verursachen.
-* **Sie müssen zunächst den [!UICONTROL Anforderungs-Assistenten] beenden, bevor Sie den [!UICONTROL Anforderungs-Manager] aktivieren.**: Obwohl [!UICONTROL Anforderungs-Manager] und der [!UICONTROL Anforderungs-Assistent] funktional verknüpft sind, ist es nicht möglich, mit dem [!UICONTROL Anforderungs-Manager] zu arbeiten, bevor Sie im [!UICONTROL Anforderungs-Assistenten] durchgeführte Aktionen abbrechen oder abschließen.
-* **Diesem Bereich ist keine Anforderung zugeordnet.**: Diese Fehlermeldung wird angezeigt, wenn Sie im [!UICONTROL Anforderungs-Manager auf die Schaltfläche [!UICONTROL Aus Blatt] klicken] wenn eine Tabellenzelle keine Anforderungen enthält. Um zu ermitteln, welche Zellen im Arbeitsblatt Anforderungen enthalten, klicken Sie auf die einzelnen Anforderungen, die in der Tabelle im [!UICONTROL Anforderungs-Manager“ aufgeführt &#x200B;]. Wenn eine Anforderung mit Zellen verknüpft ist, werden die Zellen bei Auswahl der Anforderung in der Liste markiert dargestellt.
-* **Der ausgewählte Bereich ist ungültig. Bitte einen anderen Bereich auswählen.**: Dieser Fehler tritt auf, wenn eine Zelle des Arbeitsblatts ausgewählt wird, der bereits eine Anforderung zugeordnet ist. Löschen Sie entweder die der Zelle zugeordnete Anforderung oder wählen Sie einen anderen Zellenbereich für die Verknüpfung aus. Wenn Sie Zellen löschen möchten, müssen Sie unbedingt Zellen vorher ermitteln, welche Zellen Anforderungen enthalten und die Anforderung löschen, bevor Sie die Zellen löschen (indem Sie Zeilen oder Spalten entfernen).
-* **Verlassen Sie die Excel-Zelle, während diese ausgewählt ist, um diese Funktion zu verwenden.**: Wenn Sie sich im *Bearbeitungsmodus* in einer Excel-Zelle befinden und auf eines der Report Builder-Symbole klicken, wird diese Fehlermeldung angezeigt. Unter Bearbeitungsmodus für eine Excel-Zelle ist zu verstehen, dass die Zelle ausgewählt ist und der Cursor sich in der Zelle befindet. Sie befinden sich auch im Bearbeitungsmodus in einer Excel-Zelle, wenn Sie direkt in die Leiste [!UICONTROL Formel] oder in das Feld [!UICONTROL Name] oben in Excel eingeben.
-* **Der ausgewählte Bereich überschneidet sich mit dem Bereich einer anderen Anforderung. Bitte die Auswahl ändern.**: Wenn Sie bereits eine Gruppe von Zellen mit dem Arbeitsblatt verknüpft haben, wird diese Fehlermeldung angezeigt.
+* **Sie müssen zunächst den [!UICONTROL Anforderungs-Assistenten] beenden, bevor Sie den [!UICONTROL Anforderungs-Manager] aktivieren.**: Obwohl der [!UICONTROL Anforderungs-Manager] und der [!UICONTROL Anforderungs-Assistent] funktional verknüpft sind, ist es nicht möglich, mit dem [!UICONTROL Anforderungs-Manager] zu arbeiten, bevor Sie im [!UICONTROL Anforderungs-Assistenten] durchgeführte Aktionen abschließen oder abbrechen.
+* **Diesem Bereich ist keine Anforderung zugeordnet.**: Diese Fehlermeldung wird angezeigt, wenn Sie im [!UICONTROL Anforderungs-Manager] auf die Schaltfläche [!UICONTROL Aus Blatt] klicken, aber die entsprechende Zelle im Arbeitsblatt keine Anforderungen enthält. Um festzustellen, welche Zellen im Arbeitsblatt Anforderungen enthalten, klicken Sie auf die einzelnen Anforderungen, die in der Tabelle im [!UICONTROL Anforderungs-Manager] aufgeführt sind. Wenn eine Anfrage mit Zellen verknüpft ist, werden die Zellen hervorgehoben angezeigt, wenn die Anfrage in der Tabelle ausgewählt wird.
+* **Der ausgewählte Bereich ist ungültig. Bitte einen anderen Bereich auswählen.**: Dieser Fehler tritt auf, wenn eine Zelle des Arbeitsblatts ausgewählt wird, der bereits eine Anforderung zugeordnet ist. Löschen Sie entweder die den Zellen zugeordnete Anfrage oder wählen Sie einen anderen Zellenbereich für die Zuordnung aus. Wenn Sie Zellen löschen möchten, müssen Sie unbedingt Zellen vorher ermitteln, welche Zellen Anforderungen enthalten und die Anforderung löschen, bevor Sie die Zellen löschen (indem Sie Zeilen oder Spalten entfernen).
+* **Verlassen Sie die Excel-Zelle, während diese im Fokus ist, bevor Sie diese Funktion verwenden.**: Wenn Sie sich im *Bearbeitungsmodus* in einer Excel-Zelle befinden und auf eines der Report Builder-Symbole klicken, wird diese Fehlermeldung angezeigt. Der Bearbeitungsmodus für eine Excel-Zelle bedeutet, dass die Zelle ausgewählt ist und sich der Cursor in der Zelle befindet. Sie befinden sich auch im Bearbeitungsmodus in einer Excel-Zelle, wenn Sie direkt in die Leiste [!UICONTROL Formel] oder in das Feld [!UICONTROL Name] oben in Excel eingeben.
+* **Der ausgewählte Bereich überschneidet sich mit dem Bereich einer anderen Anforderung. Bitte die Auswahl ändern.**: Wenn Sie bereits eine Gruppe von Zellen mit dem Arbeitsblatt verknüpft haben, wird dieser Fehler angezeigt.
 * **Reparaturen an Arbeitsmappen (entfernte Einträge: Formel aus dem Teil /xl/calcChain.xml)**: Manchmal werden die Formeln einer Arbeitsmappe beim Speichern oder Übertragen beschädigt. Wenn die Datei geöffnet wird, versucht Excel diese Formeln auszuführen und schlägt damit fehl. Sie können dieses Problem beheben, indem Sie `calcChain.xml` aus der Tabelle entfernen, was Excel zwingt, die Formelberechnungen zu aktualisieren.
   1. Benennen Sie die Dateierweiterung der Arbeitsmappe von `.xlsx` in `.zip` um.
   2. Dekomprimieren Sie dann den Inhalt und öffnen Sie den Ordner `/xl/`.
   3. Löschen `calcChain.xml`.
   4. Komprimieren Sie den Inhalt erneut und ändern Sie die Dateierweiterung wieder zurück in `.xlsx`.
   5. Öffnen Sie die Arbeitsmappe in Excel und aktualisieren Sie alle Report Builder-Anfragen.
-* **Excel-Zellen, die mit den Eingangsfiltern oder dem Ausgangsbereich verbunden sind, wurden möglicherweise gelöscht**: Report Builder verwendet Excel-Namen, um Datenanforderungen an Zellen anzuhängen. Wenn Sie Excel-Namen aus Names Manager löschen, kann dieser Fehler auftreten. Anfragen können nicht wiederhergestellt werden, wenn Excel-Namen gelöscht werden. Wenn die Arbeitsmappe eingeplant war, können Sie entweder eine Kopie vom Zeitplan-Manager herunterladen oder zuvor bereitgestellte Kopien der Arbeitsmappe öffnen.
+* **Excel-Zellen, die mit den Eingangsfiltern oder dem Ausgangsbereich verbunden sind, wurden möglicherweise gelöscht**: Report Builder verwendet Excel-Namen, um Datenanforderungen an Zellen anzuhängen. Wenn Sie Excel-Namen aus dem Names Manager löschen, kann dieser Fehler auftreten. Anfragen können nicht wiederhergestellt werden, wenn Excel-Namen gelöscht werden. Wenn die Arbeitsmappe geplant war, können Sie entweder eine Kopie vom Scheduling Manager herunterladen oder zuvor bereitgestellte Kopien der Arbeitsmappe öffnen.
 
 ## Anfragen protokollieren
 
 Um Anfragen zur Fehlerbehebung zu protokollieren, verwenden Sie im alten Report Builder-Add-in Folgendes:
 
-1. Wählen Sie **[!UICONTROL Optionen]**
-1. Wählen Sie **[!UICONTROL Report Builder-Anforderung in lokaler Datei protokollieren (zur Fehlerbehebung)]**.<br/>Anforderungen werden in einer Datei mit lokalem Datumsstempel in einem **[!UICONTROL ReportBuilderLogs]**-Verzeichnis im Ordner **[!UICONTROL Documents]** gespeichert.
+1. Select **[!UICONTROL Optionen]**
+1. Select **[!UICONTROL Report Builder-Anforderung in lokale Datei protokollieren (zur Fehlerbehebung)]**.<br/>Anforderungen werden in einer Datei mit lokalem Datumsstempel in einem **[!UICONTROL ReportBuilderLogs]**-Verzeichnis innerhalb Ihres **[!UICONTROL Dokumentenordners]** gespeichert.
 
