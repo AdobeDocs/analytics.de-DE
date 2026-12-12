@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 33%
+source-wordcount: '1387'
+ht-degree: 28%
 ---
 # Vergleichsoperatoren für Segmente
 
@@ -49,6 +49,18 @@ Beispiel: Sie haben einen Seitennamen namens *Mein cooles Produkt*.
 
 * Die Segmentregel **[!UICONTROL Seitenname]** **[!UICONTROL stimmt überein mit]** `* product` entspricht dem obigen Seitennamen.
 * Die Regel **[!UICONTROL Seitenname]** **[!UICONTROL stimmt jedoch überein mit]** `My \* product` nur mit dem Seitennamen *Mein* Produkt*.
+
+## Leerzeichen in Segmentwerten {#spaces}
+
+{{release-limited-testing-section}}
+
+Segmente behandeln Leerzeichen als Teil des eingegebenen Werts. Dazu gehören Leerzeichen am Anfang, in der Mitte oder am Ende eines Werts.
+
+* **Leerzeichen am Anfang oder Ende eines Werts**: Durch ein Leerzeichen am Anfang oder Ende eines Werts wird die Übereinstimmung des Werts geändert. Angenommen, Ihre App-ID-Dimension enthält die Werte `MyApp 1.4.2` und `MyApp 2.21.0` und Sie möchten alle Versionen der Version 1 ausschließen:
+  * **[!UICONTROL App-ID]** **[!UICONTROL enthält nicht]** ` 1.` (ein Leerzeichen gefolgt von `1.`) schließt `MyApp 1.4.2` aus, behält aber `MyApp 2.21.0` bei.
+  * **[!UICONTROL App-ID]** **[!UICONTROL enthält nicht]** `1.` (ohne Leerzeichen) schließt beide Werte aus, da `2.21.0` auch `1.` enthält.
+* **Leerzeichen zwischen Wörtern**: Der Operator **[!UICONTROL enthält]** wertet den gesamten Wert aus, einschließlich Leerzeichen zwischen Wörtern. Beispiel: **[!UICONTROL Seitenname]** **[!UICONTROL enthält]** `post office` Übereinstimmungen mit *Post Office Hours*, aber nicht *Kommentar abgeben* oder *Office-Standorte*. Um Elemente abzugleichen, die eines von mehreren Wörtern enthalten, verwenden Sie **[!UICONTROL , das eines von]** enthält.
+* **Werte, die nur Leerzeichen enthalten**: Ein Wert, der nur aus Leerzeichen besteht, wird wie jeder andere Wert ausgewertet. Beispiel: **[!UICONTROL Seitenname]** **[!UICONTROL enthält]** Ein einzelnes Leerzeichen entspricht jedem Seitennamen, der ein Leerzeichen enthält.
 
 ## Standardoperatoren
 
