@@ -4,13 +4,11 @@ audience: end-user
 user-guide-title: Exportleitfaden für Analytics
 breadcrumb-title: Exportleitfaden
 user-guide-description: Erfahren Sie, wie Sie mit Daten-Feeds und Data Warehouse die Ausgabe von Daten abrufen.
-source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
+source-git-commit: 72093fe6b4d3fb12e5fcfe689f6dc3011bf5087b
 workflow-type: tm+mt
-source-wordcount: '271'
+source-wordcount: '273'
 ht-degree: 94%
-
 ---
-
 
 # Exportleitfaden für Adobe Analytics {#export}
 
@@ -22,7 +20,7 @@ ht-degree: 94%
   + [Verwalten von Daten-Feeds](analytics-data-feed/df-manage-feeds.md)
   + [Verwalten von Daten-Feed-Aufträgen](analytics-data-feed/df-manage-jobs.md)
   + Daten-Feed-Inhalte {#data-feed-contents}
-    + [Daten-Feed-Inhalte – Übersicht](analytics-data-feed/c-df-contents/datafeeds-contents.md)
+    + [Überblick über die Inhalte von Daten-Feeds](analytics-data-feed/c-df-contents/datafeeds-contents.md)
     + [Metriken berechnen](analytics-data-feed/c-df-contents/datafeeds-calculate.md)
     + [Datenspaltenreferenz](analytics-data-feed/c-df-contents/datafeeds-reference.md)
     + [Seitenereignissuche](analytics-data-feed/c-df-contents/datafeeds-page-event.md)
@@ -30,6 +28,7 @@ ht-degree: 94%
     + [Merchandising-eVar-Suche](analytics-data-feed/c-df-contents/merchandising-evar-lookup.md)
     + [Sonderzeichen](analytics-data-feed/c-df-contents/datafeeds-spec-chars.md)
     + [Verspätete Treffer](analytics-data-feed/c-df-contents/late-arriving-hits.md)
+    + [DMA-Daten](analytics-data-feed/c-df-contents/dma-data.md)
   + [Häufig gestellte Fragen zu Daten-Feeds](analytics-data-feed/df-faq.md)
   + [Best Practices für Daten-Feeds](analytics-data-feed/data-feeds-best-practices.md)
   + [Fehlerbehebung bei Daten-Feeds](analytics-data-feed/troubleshooting.md)
@@ -60,8 +59,8 @@ ht-degree: 94%
     + [Daten-Feeds](ftp-and-sftp/c-set-up-ftp-accounts/ftp-datafeeds.md)
     + [Von Data Warehouse bereitgestellte Berichte](ftp-and-sftp/c-set-up-ftp-accounts/ftp-dw-reports.md)
     + [Von Report Builder bereitgestellte Berichte](ftp-and-sftp/c-set-up-ftp-accounts/ftp-arb-reports.md)
-    + [Engineering Services-Interaktionen mit FTP](ftp-and-sftp/c-set-up-ftp-accounts/ftp-eng-services.md)
-  + [FTP-Beschränkungen und Datenaufbewahrung](ftp-and-sftp/ftp-limits.md)
+    + [Engineering Services-Projekte mit FTP](ftp-and-sftp/c-set-up-ftp-accounts/ftp-eng-services.md)
+  + [FTP-Beschränkungen und Datenspeicherung](ftp-and-sftp/ftp-limits.md)
   + [FTP-Daten und FTP-Konten löschen](ftp-and-sftp/ftp-delete.md)
   + [Gelöschte FTP-Daten und FTP-Konten wiederherstellen](ftp-and-sftp/ftp-restore.md)
   + [Adobe FTP-Server aktualisieren](ftp-and-sftp/ftp-upgrade.md)
@@ -69,7 +68,7 @@ ht-degree: 94%
   + [FTP-Verarbeitungszeiten](ftp-and-sftp/ftp-processing.md)
   + Secure File Transfer Protocol {#secure-file-transfer-protocol}
     + [Aktualisierung der SFTP-Services – Häufig gestellte Fragen](ftp-and-sftp/c-sftp/sftp-upgrade.md)
-    + [Secure File Transfer Protocol – Übersicht](ftp-and-sftp/c-sftp/ftp-sftp.md)
+    + [Secure File Transfer Protocol – Überblick](ftp-and-sftp/c-sftp/ftp-sftp.md)
     + [Verbindung zu einem Adobe FTP-Konto mit SFTP herstellen](ftp-and-sftp/c-sftp/ftp-sftp-connect.md)
     + [Adobe-Daten an ein externes FTP-Konto mit SFTP senden](ftp-and-sftp/c-sftp/ftp-sftp-transfer.md)
     + [Data Warehouse-Anforderungen an SFTP-Server senden](ftp-and-sftp/c-sftp/ftp-sftp-dw.md)

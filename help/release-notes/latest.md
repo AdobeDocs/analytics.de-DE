@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
+source-git-commit: 63fd2c99dcb3dd4abc07c1a49ce7cae813c5d929
 workflow-type: tm+mt
-source-wordcount: '2008'
-ht-degree: 24%
+source-wordcount: '2173'
+ht-degree: 23%
 ---
 # Aktuelle Adobe Analytics-Versionshinweise (Oktober - Dezember 2026)
 
-**Letzte Aktualisierung**: 11. Dezember 2026
+**Letzte Aktualisierung**: 16. Dezember 2026
 
 Diese Versionshinweise beziehen sich auf den Veröffentlichungszeitraum vom Oktober 2026. Die Versionen von Adobe Analytics basieren auf einem [Modell der kontinuierlichen Bereitstellung](releases.md), das einen besser skalierbaren Schritt-für-Schritt-Ansatz für die Implementierung von Funktionen ermöglicht. Dementsprechend werden diese Versionshinweise mehrmals im Monat aktualisiert. Bitte überprüfen Sie sie regelmäßig.
 
@@ -82,6 +82,12 @@ Diese Versionshinweise beziehen sich auf den Veröffentlichungszeitraum vom Okto
 **Terminierte Berichte**: AN-512029, AN-498635, AN-494373, AN-493900
 **Segmentierung**: AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
 **Sonstige**: AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399, AN-510733
+
+### Wichtige Hinweise für Adobe Analytics-Administratoren {#admin}
+
+| Hinweis | Datum hinzugefügt oder aktualisiert | Beschreibung |
+| --- | --- | --- |
+| **Bevorstehende Änderung der DMA-Daten in Daten-Feeds** | &#x200B;15. Dezember 2026 | Nielsen hat die Lizenzbedingungen für die Daten seines Designated Market Area (DMA) aktualisiert, da sie sich auf Daten-Feeds beziehen. Ab dem 31. März 2027 **werden die Spalten `geo_dma` und `m_geo_dma` in Daten-Feeds nur für Organisationen ausgefüllt, die eine Lizenzvereinbarung direkt mit Nielsen haben.** Für alle anderen Organisationen bleiben diese Spalten in Daten-Feeds, sodass vorhandene Feed-Konfigurationen weiterhin funktionieren, sie jedoch eine leere Zeichenfolge (`""`) in neu bereitgestellten Dateien enthalten.<p>Dies hat keine Auswirkungen auf DMA-Daten in Analysis Workspace, Data Warehouse oder terminierten Berichten. Daten-Feed-Dateien, die vor dem 31. März 2027 bereitgestellt wurden, werden nicht geändert.</p><p>Wenn Ihr Unternehmen auf DMA-Daten in Daten-Feeds angewiesen ist, sollten Sie den Nielsen-Lizenzierungsprozess rechtzeitig vor dem 31. März 2027 starten, um Unterbrechungen zu vermeiden.</p><p>Weitere Informationen, einschließlich der Aktivierung von DMA-Daten für Ihr Unternehmen, nachdem Sie eine Nielsen-Lizenz erworben haben, finden Sie unter [DMA-Daten in Daten-Feeds](/help/export/analytics-data-feed/c-df-contents/dma-data.md).</p> |
 
 ### Mitteilungen über das Ende der Nutzungsdauer (EOL) {#eol}
 
