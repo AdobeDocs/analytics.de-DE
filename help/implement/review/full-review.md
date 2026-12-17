@@ -45,7 +45,7 @@ Warum sollten Sie Ihre Implementierung alle 6 Monate prüfen? Weil Sie sicherst
 
 ## &#x200B;1. Stellen Sie sicher, dass Ihre Implementierung weiterhin vollständig an Ihren geschäftlichen Anforderungen ausgerichtet ist
 
-Treffen Sie sich mit dem Geschäftsinhaber und/oder den Business-Analysten, um die sich wandelnden Geschäftsanforderungen zu besprechen. Finden Sie für alle Anforderungen oder Messgelegenheiten, die derzeit von Ihrer Implementierung nicht erfüllt werden, heraus, wie Sie Ihre KPIs und Messpläne aktualisieren können. Denken Sie daran, Ihre Änderungen in Ihrer [BRD und SDR](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document) aufzuzeichnen.
+Treffen Sie sich mit dem Geschäftsinhaber und/oder den Business-Analysten, um die sich wandelnden Geschäftsanforderungen zu besprechen. Finden Sie für alle Anforderungen oder Messgelegenheiten, die derzeit von Ihrer Implementierung nicht erfüllt werden, heraus, wie Sie Ihre KPIs und Messpläne aktualisieren können. Denken Sie daran, Ihre Änderungen in Ihrer [BRD und SDR](https://experienceleague.adobe.com/de/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document) aufzuzeichnen.
 
 ## &#x200B;2. Stellen Sie sicher, dass Ihre Metriken und Variablen weiterhin gut funktionieren.
 

@@ -52,7 +52,7 @@ Hin und wieder stattfindende Code-Aktualisierungen können unbeabsichtigte Auswi
 * Erstellen Sie Dashboards, um stündliche Trend-Ansichten dieser kritischen Metriken und Variablen anzuzeigen (oder richten Sie [Warnhinweise](/help/components/alerts/alerts-overview.md) für jede Metrik ein). Überwachen Sie sie dann ein oder zwei Tage lang, um sicherzustellen, dass Sie die erwarteten Daten erhalten und die Daten korrekt sind. Suchen Sie nach Wendepunkten. Seien Sie bereit, alle kritischen Probleme sofort zu beheben. Wenn Sie Abweichungen feststellen, sollten Sie sich Ihre Datenschicht, Tag-Manager-Regeln und Verarbeitungsregeln ansehen, um den Grund herauszufinden.
 * Führen Sie [Analytics Health Dashboard](https://adobe.ly/aahealth) erneut aus, um allgemeine Trends Ihrer KPI-Metriken und -Variablen zu überwachen.
 
-*Weitere Informationen dazu, wie Sie sicherstellen können, dass Ihre Metriken und Variablen ihre Aufgabe ordnungsgemäß erfüllen, finden Sie in [diesen Tipps](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134) von der Adobe Analytics-Expertin Sarah Owen.*
+*Weitere Informationen dazu, wie Sie sicherstellen können, dass Ihre Metriken und Variablen ihre Aufgabe ordnungsgemäß erfüllen, finden Sie in [diesen Tipps](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134?lang=de) von der Adobe Analytics-Expertin Sarah Owen.*
 
 ## &#x200B;3. Prüfen Sie die Daten aus dem aktualisierten Abschnitt Ihrer Site sorgfältig
 
@@ -62,7 +62,7 @@ Stellen Sie sicher, dass die letzte Site-Veröffentlichung die Datenerfassung f�
 
 Wenn Sie kürzlich Kennzahlen oder Variablen hinzugefügt oder geändert haben, müssen Sie Ihr Unternehmensanforderungsdokument (Business Requirement Document, BRD) und Ihre Lösungs-Design-Referenz (Solution Design Reference, SDR) aktualisieren.
 
-Wenn Sie keine Dokumentation über Ihre Implementierung haben, exportieren Sie eine Liste von Variablen und erstellen Sie Ihre BRD oder SDR mithilfe [dieser Vorlage](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
+Wenn Sie keine Dokumentation über Ihre Implementierung haben, exportieren Sie eine Liste von Variablen und erstellen Sie Ihre BRD oder SDR mithilfe [dieser Vorlage](https://experienceleague.adobe.com/de/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;5. Schließen Sie sofort alle Lücken in Ihrer Datenqualität
 
