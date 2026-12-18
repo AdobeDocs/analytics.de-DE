@@ -1,6 +1,6 @@
 ---
 title: Gezielte Prüfung (nach jeder Website-Veröffentlichung)
-description: Führen Sie diese Schritte aus, um sicherzustellen, dass Ihre Implementierung fehlerfrei und im Einklang mit Ihren KPIs ausgeführt wird.
+description: Folgen Sie diesen Schritten, um sicherzustellen, dass Ihre Implementierung fehlerfrei und im Einklang mit Ihren KPIs ausgeführt wird.
 feature: Implementation Basics
 exl-id: e38f92b6-bd6e-4835-a8e5-0f29ac962066
 role: Admin, Leader
@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 62%
+source-wordcount: '530'
+ht-degree: 53%
 ---
 # Gezielte Prüfung (nach jeder Website-Veröffentlichung)
 
@@ -43,16 +43,16 @@ Warum sollten Sie Ihre Implementierung alle paar Monate prüfen? So können Sie 
 
 ## &#x200B;1. Beginnen Sie mit Ihren fünf wichtigsten KPIs
 
-Die Kenntnis der 5 wichtigsten Leistungsindikatoren (Key Performance Indicators, KPIs) hilft Ihnen bei der Bestimmung der zugehörigen Kennzahlen und Dimensionen, die Sie untersuchen müssen. Wenn Sie Ihre KPIs in den letzten 6 Monaten nicht aktualisiert haben oder Ihr Unternehmen noch keine KPIs erstellt hat, befolgen Sie [diese Anweisungen](/help/implement/review/define-kpis.md).
+Wenn Sie Ihre fünf wichtigsten Leistungsindikatoren (KPIs) kennen, können Sie die zugehörigen Metriken und Dimensionen ermitteln, die Sie untersuchen müssen. Wenn Sie Ihre KPIs in den letzten 6 Monaten nicht aktualisiert haben oder Ihr Unternehmen noch keine KPIs erstellt hat, befolgen Sie [diese Anweisungen](/help/implement/review/define-kpis.md).
 
 ## &#x200B;2. Stellen Sie sicher, dass Ihre KPI-Metriken und -Variablen weiterhin ihre Aufgabe gut erfüllen
 
 Hin und wieder stattfindende Code-Aktualisierungen können unbeabsichtigte Auswirkungen haben. Sie sollten sicherstellen, dass alle Metriken und Dimensionen, die Ihren [wichtigsten 5 KPIs](/help/implement/review/define-kpis.md) zugeordnet sind, weiterhin ihre Aufgabe korrekt erfüllen. Idealerweise erfolgt dies unmittelbar nach einer Website-Veröffentlichung. Falls Sie es in den letzten Monaten nicht getan haben, tun Sie es *jetzt*. Gehen Sie folgendermaßen vor:
 
-* Erstellen Sie Dashboards, um stündliche Trend-Ansichten dieser kritischen Metriken und Variablen anzuzeigen (oder richten Sie [Warnhinweise](/help/components/alerts/alerts-overview.md) für jede Metrik ein). Überwachen Sie sie dann ein oder zwei Tage lang, um sicherzustellen, dass Sie die erwarteten Daten erhalten und die Daten korrekt sind. Suchen Sie nach Wendepunkten. Seien Sie bereit, alle wichtigen Probleme sofort zu beheben. Wenn Sie Abweichungen feststellen, sollten Sie sich Ihre Datenschicht, Tag-Manager-Regeln und Verarbeitungsregeln ansehen, um den Grund herauszufinden.
-* Führen Sie [Analytics Health Dashboard](https://express.adobe.com/page/tnNQGNlfzta3b/) erneut aus, um allgemeine Trends Ihrer KPI-Metriken und -Variablen zu überwachen.
+* Erstellen Sie Dashboards, um stündliche Trend-Ansichten dieser kritischen Metriken und Variablen anzuzeigen (oder richten Sie [Warnhinweise](/help/components/alerts/alerts-overview.md) für jede Metrik ein). Überwachen Sie sie dann ein oder zwei Tage lang, um sicherzustellen, dass Sie die erwarteten Daten erhalten und die Daten korrekt sind. Suchen Sie nach Wendepunkten. Seien Sie bereit, alle kritischen Probleme sofort zu beheben. Wenn Sie Abweichungen feststellen, sollten Sie sich Ihre Datenschicht, Tag-Manager-Regeln und Verarbeitungsregeln ansehen, um den Grund herauszufinden.
+* Führen Sie [Analytics Health Dashboard](https://adobe.ly/aahealth) erneut aus, um allgemeine Trends Ihrer KPI-Metriken und -Variablen zu überwachen.
 
-*Weitere Informationen dazu, wie Sie sicherstellen können, dass Ihre Metriken und Variablen ihre Aufgabe ordnungsgemäß erfüllen, finden Sie in [diesen Tipps](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-discussions/my-five-best-tips-for-keeping-adobe-analytics-humming/td-p/388608?profile.language=de) von der Adobe Analytics-Expertin Sarah Owen.*
+*Weitere Informationen dazu, wie Sie sicherstellen können, dass Ihre Metriken und Variablen ihre Aufgabe ordnungsgemäß erfüllen, finden Sie in [diesen Tipps](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134?lang=de) von der Adobe Analytics-Expertin Sarah Owen.*
 
 ## &#x200B;3. Prüfen Sie die Daten aus dem aktualisierten Abschnitt Ihrer Site sorgfältig
 
@@ -62,7 +62,7 @@ Stellen Sie sicher, dass die letzte Site-Veröffentlichung die Datenerfassung f�
 
 Wenn Sie kürzlich Kennzahlen oder Variablen hinzugefügt oder geändert haben, müssen Sie Ihr Unternehmensanforderungsdokument (Business Requirement Document, BRD) und Ihre Lösungs-Design-Referenz (Solution Design Reference, SDR) aktualisieren.
 
-Wenn Sie nicht über die Dokumentation Ihrer Implementierung verfügen, exportieren Sie eine Liste von Variablen und erstellen Sie Ihre BRD oder SDR mithilfe [dieser Vorlage](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=de#implementation).
+Wenn Sie keine Dokumentation über Ihre Implementierung haben, exportieren Sie eine Liste von Variablen und erstellen Sie Ihre BRD oder SDR mithilfe [dieser Vorlage](https://experienceleague.adobe.com/de/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;5. Schließen Sie sofort alle Lücken in Ihrer Datenqualität
 
@@ -73,7 +73,7 @@ Beurteilen Sie die Situation und erstellen Sie einen Plan zur Berichtigung der D
 
 >[!BEGINSHADEBOX]
 
-Unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Überprüfen der Implementierung](https://video.tv.adobe.com/v/3440178?captions=ger&quality=12&learn=on){target="_blank"} finden Sie ein Demovideo.
+Unter ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Überprüfen der Implementierung](https://video.tv.adobe.com/v/3440178?captions=ger&quality=12&learn=on){target="_blank"} finden Sie ein Demo-Video.
 
 >[!ENDSHADEBOX]
 
