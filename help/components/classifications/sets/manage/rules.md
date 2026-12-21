@@ -23,9 +23,9 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: adb1abb0c0eab08dff8debe57bb52ec098df2a56
+source-git-commit: 5ca8959b37d41b78a6c70fa248cab94cd9866def
 workflow-type: tm+mt
-source-wordcount: '1694'
+source-wordcount: '1757'
 ht-degree: 13%
 ---
 # Regeln für Klassifizierungssätze
@@ -44,28 +44,28 @@ Sie definieren Regeln im Kontext eines Klassifizierungssatzes. Dieser Kontext be
 
 So definieren Sie einen Regelsatz für einen Klassifizierungssatz:
 
-1. Wählen Sie **[!UICONTROL Komponenten]** in der oberen Menüleiste von Adobe Analytics aus und wählen Sie dann **[!UICONTROL Klassifizierungssätze]**.
-1. Wählen **[!UICONTROL unter]** die Registerkarte **[!UICONTROL Klassifizierungssätze]** aus.
-1. Wählen **[!UICONTROL Manager Klassifizierungssätze]** Klassifizierungssatz aus, für den Sie die Regeln definieren möchten.
-1. Wählen Sie **[!UICONTROL Dialogfeld „Klassifizierungssatz _(Klassifizierungssatzname_]**&#x200B;die Registerkarte **[!UICONTROL Regeln]**&#x200B;aus.
+1. Select **[!UICONTROL Komponenten]** in der oberen Menüleiste von Adobe Analytics und **[!UICONTROL Klassifizierungssätze]** auswählen.
+1. Wählen Sie in **[!UICONTROL Klassifizierungssätze]** die Registerkarte **[!UICONTROL Klassifizierungssätze]** aus.
+1. Wählen Sie im Manager **[!UICONTROL Klassifizierungssätze]** den Klassifizierungssatz aus, für den Sie die Regeln definieren möchten.
+1. Wählen Sie im Dialogfeld **[!UICONTROL Klassifizierungssatz: _Klassifizierungssatzname_]**&#x200B;die Registerkarte **[!UICONTROL Regeln]**&#x200B;aus.
 
-   * Beim erstmaligen Zugriff auf **[!UICONTROL Rules]**-Oberfläche oder bei Verwendung des Legacy-Builders wird ein Dialogfeld angezeigt, das Ihnen bei den ersten Schritten hilft. Die Optionen sind:
+   * Beim erstmaligen Zugriff auf die Schnittstelle **[!UICONTROL Regeln]** oder bei Verwendung des Legacy-Builders wird ein Dialogfeld angezeigt, das Ihnen bei den ersten Schritten hilft. Die Optionen sind:
 
      * **Migrieren vorhandener Regeln**. Importieren Sie Ihre aktuellen Klassifizierungsregeln und arbeiten Sie weiterhin mit diesen Regeln in der neuen Benutzeroberfläche. Ihre vorhandenen Regeln werden beibehalten und in das neue Format konvertiert.
-       * Wählen Sie **[!UICONTROL Regeln migrieren]** aus, um fortzufahren.
-       * Lesen Sie **[!UICONTROL Dialogfeld &quot;]** bestätigen“ die Auswirkungen der Migration.
-         * Wählen Sie **[!UICONTROL Regeln migrieren]** aus, um die Migration zu bestätigen. Verwenden Sie nach Abschluss der Migration die [Regelsatzschnittstelle), &#x200B;](#rule-set-interface) neue Regeln zu erstellen und Ihre vorhandenen migrierten Regeln zu bearbeiten.
-         * Wählen Sie **[!UICONTROL Abbrechen]**, um die Migration abzubrechen
+       * Select **[!UICONTROL Regeln migrieren]**, um fortzufahren.
+       * Lesen Sie im Dialogfeld **[!UICONTROL Migration bestätigen]** die Auswirkungen der Migration.
+         * Select **[!UICONTROL Migrierungsregeln]** zur Bestätigung der Migration. Verwenden Sie nach Abschluss der Migration die [Regelsatzschnittstelle](#rule-set-interface), um neue Regeln zu erstellen und Ihre vorhandenen migrierten Regeln zu bearbeiten.
+         * Select **[!UICONTROL Abbrechen]**, um die Migration abzubrechen
 
-     * **Neu starten**. Erstellen Sie neue Klassifizierungsregeln mithilfe des neuen Regel-Builders von Grund auf. Wählen Sie diese Option aus, wenn Sie Ihre Klassifizierungslogik neu entwerfen oder mit neuen Klassifizierungsregeln neu beginnen möchten.
-       * Wählen Sie **[!UICONTROL Neue Regeln erstellen]** aus, um fortzufahren.
-       * Lesen Sie **[!UICONTROL Dialogfeld „Neuen]** bestätigen“ die Auswirkungen eines Neustarts.
-         * Wählen Sie **[!UICONTROL Neu starten]**, um einen Neustart zu bestätigen und vorhandene Regeln zu verwerfen. Verwenden Sie die [Regelsatzschnittstelle](#rule-set-interface) um neue Regeln zu erstellen.
+     * **Neu beginnen**. Erstellen Sie neue Klassifizierungsregeln mithilfe des neuen Regel-Builders von Grund auf. Select Wählen Sie diese Option aus, wenn Sie Ihre Klassifizierungslogik neu entwerfen oder mit neuen Klassifizierungsregeln neu beginnen möchten.
+       * Select **[!UICONTROL Neue Regeln erstellen]**, um fortzufahren.
+       * Lesen Sie im Dialogfeld **[!UICONTROL Neuen Start bestätigen]** die Auswirkungen eines Neustarts.
+         * Select **[!UICONTROL Neu starten]**, um einen Neustart zu bestätigen und bestehende Regeln zu verwerfen. Verwenden Sie die [Regelsatzschnittstelle](#rule-set-interface), um neue Regeln zu erstellen.
          * Wählen Sie zum Abbrechen **[!UICONTROL Abbrechen]** aus.
 
 
-     * **Alte Benutzeroberfläche**. Verwenden Sie weiterhin die vorherige Benutzeroberfläche des Regel-Builders. Sie können jederzeit zum neuen Erlebnis migrieren, wenn Sie bereit sind.
-       * Wählen Sie **[!UICONTROL Zur alten Benutzeroberfläche wechseln]** aus, um fortzufahren. Sie werden zur veralteten Benutzeroberfläche **[!UICONTROL Classification Rule Builder]**.
+     * **Alte Schnittstelle verwenden**. Verwenden Sie weiterhin die vorherige Benutzeroberfläche des Regel-Builders. Sie können jederzeit zum neuen Erlebnis migrieren, wenn Sie bereit sind.
+       * Select **[!UICONTROL Wechseln Sie zur alten Schnittstelle]**, um fortzufahren. Sie werden zur veralteten Schnittstelle **[!UICONTROL Classification Rule Builder]** weitergeleitet.
 
    * Wenn Sie bereits Regeln migriert oder neue Regeln für einen Klassifizierungssatz erstellt haben, landen Sie direkt in der Benutzeroberfläche des Regelsatzes.
 
@@ -81,15 +81,16 @@ So definieren Sie einen Regelsatz für einen Klassifizierungssatz:
 
 Verwenden Sie zum Erstellen oder Bearbeiten von Regeln die Benutzeroberfläche „Regelsatz“.
 
-![Regelsatz-Schnittstelle](assets/rulesets-ui.png)
+![Regelsatzschnittstelle](assets/rulesets-ui.png)
 
 | | Name | Beschreibung |
 |---|---|---|
-| 1 | **[!UICONTROL Funktionen]** | Im Bereich **[!UICONTROL Funktionen]** können Sie Ihre Funktionen auswählen und per Drag-and-Drop in den Regelsatz-Builder ziehen. |
-| 2 | **Rule Set Builder** | Sie erstellen Ihren Regelsatz mit einer oder mehreren Regeln. Eine Regel ist die Implementierung einer Funktion, die immer nur einer Funktion zugeordnet ist. Eine Funktion kann über mehrere Operatoren verfügen. Sie erstellen eine Regel, indem Sie eine Funktion per Drag-and-Drop in den Regelsatz-Builder ziehen. Der Funktionstyp definiert die Schnittstelle der Regel. <br/>Weitere Informationen finden Sie auf der [Oberfläche für Regeln](#rule-interface).<br/>Funktionen können an jeder beliebigen Stelle eingefügt werden. Die Funktionen werden nacheinander ausgeführt, um die endgültigen Werte für die Klassifizierungen zu bestimmen.<br/>Mit **[!UICONTROL Alle reduzieren]** reduzieren Sie alle Regeln und verwenden Sie **[!UICONTROL Alle erweitern]**, um alle Regeln zu erweitern. |
-| 3 | **[!UICONTROL Status]** | Zeigt Status und Datum der letzten Änderung des Regelsatzes an. <br/>Wählen Sie **[!UICONTROL Aktivieren]** aus, um den Regelsatz zu aktivieren. <br/>Wählen Sie **[!UICONTROL Deaktivieren]** aus, um den Regelsatz zu deaktivieren. |
-| 4 | **[!UICONTROL Lookback]** | Geben Sie das Lookback-Fenster für den Regelsatz an.<br/>Wählen Sie eine Option (von 1 Monat bis 6 Monate) aus dem Dropdown-Menü aus.<br/>Wählen Sie **[!UICONTROL Lookback durchführen]** aus, um einen Lookback unter Verwendung des ausgewählten Lookback-Zeitraums durchzuführen. |
-| 5 | **[!UICONTROL Testoptionen]** | Verwenden Sie Beispiel-Schlüsseldimensionswerte, um die Klassifizierungen zu testen: <ul><li>Fügen Sie Werte im Textbereich **[!UICONTROL Beispielschlüssel“ hinzu]** fügen Sie sie ein.<br/>Überprüfen Sie **[!UICONTROL Beispielschlüssel speichern]** um sicherzustellen, dass Beispielschlüssel in verschiedenen Verwendungsbereichen der Regelsatzschnittstelle bestehen bleiben.</li><li>Wählen **[!UICONTROL Regelsatz testen]**, um den Regelsatz zu testen.</li></ul> |
+| 1 | **[!UICONTROL Funktionen]** | Im Bereich **[!UICONTROL Funktionen]** können Sie Ihre Funktionen auswählen und per Drag-and-Drop in den Regelsatzgenerator ziehen. |
+| 2 | **Regelsatz-Builder** | Sie erstellen Ihren Regelsatz mit einer oder mehreren Regeln. Eine Regel ist die Implementierung einer Funktion, die immer nur einer Funktion zugeordnet ist. Eine Funktion kann über mehrere Operatoren verfügen. Sie erstellen eine Regel, indem Sie eine Funktion per Drag-and-Drop in den Regelsatz-Builder ziehen. Der Funktionstyp definiert die Schnittstelle der Regel. <br/>Weitere Informationen finden Sie auf der [Oberfläche für Regeln](#rule-interface).<br/>Funktionen können an jeder beliebigen Stelle eingefügt werden. Die Funktionen werden nacheinander ausgeführt, um die endgültigen Werte für die Klassifizierungen zu ermitteln.<br/>Alle reduzieren **[!UICONTROL Alle reduzieren]**, um alle Regeln zu reduzieren, und **[!UICONTROL Alle erweitern]**, um alle Regeln zu erweitern. |
+| 3 | **[!UICONTROL Status]** | Zeigt Status und Datum der letzten Änderung des Regelsatzes an. <br/>Select **[!UICONTROL Aktivieren]**, um den Regelsatz zu aktivieren. <br/>Select **[!UICONTROL Deaktivieren]**, um den Regelsatz zu deaktivieren. |
+| 4 | **[!UICONTROL Werte überschreiben]** | Select - Überschreiben von Werten. <ul><li>**[!UICONTROL Vorhandene Werte überschreiben]**. Überschreibt einen Wert, der bereits in den Klassifizierungsdaten vorhanden ist.</li><li>**[!UICONTROL Nur nicht eingestellte Werte überschreiben]**. Überschreibt nur einen nicht festgelegten Wert (unset).</li></ul>Beispiel:<table><thead><tr><th scope="col">Einstellung</th><th scope="col">Vorhandene Daten</th><th scope="col">Regelergebnis</th><th scope="col">Resultat</th></tr></thead><tbody><tr><td>Vorhandene Werte überschreiben</td><td>Partner</td><td>E-Mail</td><td>**E-Mail**</td></tr><tr><td>Nur nicht eingestellte Werte überschreiben</td><td>Partner</td><td>E-Mail</td><td>**Partner**</td></tr><tr><td>Nur nicht eingestellte Werte überschreiben</td><td>*Einstellung aufheben*</td><td>E-Mail</td><td>**E-Mail**</td></tr></tbody></table> |
+| 5 | **[!UICONTROL Lookback]** | Geben Sie das Lookback-Fenster für den Regelsatz an.<br/>Select hat eine Option (von 1 Monat bis 6 Monate) aus dem Dropdown-Menü.<br/>Select **[!UICONTROL Lookback durchführen]**, um einen Lookback unter Verwendung des ausgewählten Lookback-Zeitraums durchzuführen. |
+| 6 | **[!UICONTROL Testoptionen]** | Verwenden Sie Beispiel-Schlüsseldimensionswerte, um die Klassifizierungen zu testen: <ul><li>Fügen Sie Werte in den Textbereich **[!UICONTROL Beispielschlüssel]** ein oder fügen Sie sie ein.<br/>Überprüfen Sie **[!UICONTROL Denken Sie an die Beispielschlüssel]**, um sicherzustellen, dass die Beispielschlüssel über verschiedene Verwendungszwecke der Regelsatzschnittstelle hinweg bestehen bleiben.</li><li>Select **[!UICONTROL Regelsatz testen]**, um den Regelsatz zu testen.</li></ul> |
 
 
 ## Oberfläche für Regeln
@@ -101,10 +102,10 @@ Sie definieren jede einzelne Regel innerhalb des Regelsatzes in der Benutzerober
 | | Beschreibung |
 |---|---|
 | 1 | Der Name der ausgewählten Funktion und die für die Funktion eingegebene Eingabe. |
-| 2 | Die Eingabe für die ausgewählte Funktion. Die Eingabe hängt von der gewählten Funktion ab. Für die Funktion **[!UICONTROL Regulärer Ausdruck]** ist die Eingabe beispielsweise ein regulärer Ausdruck. Und für die **[!UICONTROL Split]**-Funktion ist die Eingabe ein Token. Geben Sie die entsprechende Eingabe für die spezifische Funktion ein. Beispiel: `^(.+)\:(.+)\:(.+)$` für einen regulären Ausdruck, der drei Klassifizierungen in einem internen Kampagnen-Code identifiziert. |
-| 3 | Jeder Vorgang legt eine bestimmte Klassifizierung auf einen Wert fest. <br/>Wählen Sie im Dropdown-Menü **[!UICONTROL Klassifizierung festlegen]** eine Klassifizierung aus und geben Sie einen Wert für &quot;**[!UICONTROL &quot;]**. <br/>Verwenden Sie ![CrossSize400](/help/assets/icons/CrossSize400.svg), um einen Vorgang aus der Liste zu löschen. |
-| 4 | Wählen Sie ![Hinzufügen](/help/assets/icons/Add.svg) **[!UICONTROL Vorgang hinzufügen]** aus, um der Funktion einen zusätzlichen Vorgang hinzuzufügen. |
-| 5 | Wählen Sie ![ChevronDown](/help/assets/icons2/ChevronDown.svg) aus, um die Regel auszublenden. Wählen Sie ![ChevronLeft](/help/assets/icons/ChevronLeft.svg) aus, um die Regel zu erweitern.<br/>Wählen Sie ![CrossSize400](/help/assets/icons/CrossSize400.svg) aus, um die Regel zu löschen. |
+| 2 | Die Eingabe für die ausgewählte Funktion. Die Eingabe hängt von der gewählten Funktion ab. Für die Funktion **[!UICONTROL Regulärer Ausdruck]** ist die Eingabe beispielsweise ein regulärer Ausdruck. Und für die Funktion **[!UICONTROL Aufspaltung]** ist die Eingabe ein Token. Geben Sie die entsprechende Eingabe für die spezifische Funktion ein. Beispiel: `^(.+)\:(.+)\:(.+)$` für einen regulären Ausdruck, der drei Klassifizierungen in einem internen Kampagnen-Code identifiziert. |
+| 3 | Jeder Vorgang legt eine bestimmte Klassifizierung auf einen Wert fest. <br/>Select eine Klassifizierung aus dem Dropdown-Menü **[!UICONTROL Klassifizierung festlegen]** und geben Sie einen Wert für **[!UICONTROL bis]** ein. <br/>Verwenden Sie ![CrossSize400](/help/assets/icons/CrossSize400.svg), um einen Vorgang aus der Liste zu löschen. |
+| 4 | Select ![Hinzufügen](/help/assets/icons/Add.svg) **[!UICONTROL Vorgang hinzufügen]**, um einen zusätzlichen Vorgang zur Funktion hinzuzufügen. |
+| 5 | Select ![ChevronDown](/help/assets/icons2/ChevronDown.svg), um die Regel auszublenden. Select ![ChevronLeft](/help/assets/icons/ChevronLeft.svg) zum Erweitern der Regel.<br/>Select ![CrossSize400](/help/assets/icons/CrossSize400.svg) zum Löschen der Regel. |
 
 ## Funktionsreferenz
 
@@ -119,21 +120,21 @@ Legt eine Klassifizierung basierend auf einem bestimmten Wert fest, mit dem die 
 
 #### Erforderliche Eingabe
 
-Geben Sie einen Wert für **[!UICONTROL Beginnt mit“]**. Beispiel: `em`.
+Einen Wert für **[!UICONTROL Beginnt mit]** eingeben. Beispiel: `em`.
 
 #### Anwendungsfall
 
-Sie möchten eine Regel definieren, die `Email` als Wert für die Klassifizierung **[!UICONTROL Kanal]** zuweist, wenn der Wert für die Schlüsseldimension Interne Kampagne mit `em` beginnt (z. B.: `em:FY2025:Summer Sale`).
+Sie möchten eine Regel definieren, die `Email` als Wert für die **[!UICONTROL Kanal]**-Klassifizierung zuweist, wenn der Wert für die Schlüsseldimension Interne Kampagne mit `em` beginnt (zum Beispiel: `em:FY2025:Summer Sale`).
 
 >[!BEGINTABS]
 
 >[!TAB Regel]
 
-![Regel - Beginnt mit](assets/rule-startswith.png)
+![Regel - beginnt mit](assets/rule-startswith.png)
 
 >[!TAB Testergebnisse]
 
-![Regel - Beginnt mit Testergebnissen](assets/rule-startswith-test.png)
+![Regel - beginnt mit Testergebnissen](assets/rule-startswith-test.png)
 
 >[!ENDTABS]
 
@@ -149,17 +150,17 @@ Legt eine Klassifizierung basierend auf einem bestimmten Wert fest, mit dem die 
 
 #### Erforderliche Eingabe
 
-Geben Sie einen Wert für **[!UICONTROL Endet mit]** ein. Beispiel: `2025`.
+Einen Wert für **[!UICONTROL Endet mit]** eingeben. Beispiel: `2025`.
 
 #### Anwendungsfall
 
-Sie möchten eine Regel definieren, die `2025` als Wert der Klassifizierung **[!UICONTROL Jahr]** zuweist, wenn der Wert für die Schlüsseldimension Interne Kampagne `2025` enthält (z. B.: `em:Summer Sale:FY2025`).
+Sie möchten eine Regel definieren, um `2025` als Wert der Klassifizierung **[!UICONTROL Jahr]** zuzuweisen, wenn der Wert für die Schlüsseldimension Interne Kampagne `2025` enthält (z. B.: `em:Summer Sale:FY2025`).
 
 >[!BEGINTABS]
 
 >[!TAB Regel]
 
-![rule - endet mit](assets/rule-endswith.png)
+![Regel - Endet mit](assets/rule-endswith.png)
 
 >[!TAB Testergebnisse]
 
@@ -178,22 +179,22 @@ Legt eine Klassifizierung auf Grundlage eines bestimmten Werts fest, den die Sch
 
 #### Erforderliche Eingabe
 
-Geben Sie einen Wert für **[!UICONTROL Enthält]** ein. Beispiel: `Winter`.
+Wert eingeben für **[!UICONTROL Enthält]**. Beispiel: `Winter`.
 
 #### Anwendungsfall
 
-Sie möchten eine Regel definieren, um der Klassifizierung **[!UICONTROL Typ“ `Winter Sale` als Wert zuzuweisen]** wenn der Wert für die Schlüsseldimension Interne Kampagne `Winter` enthält (z. B.: `fb:Winter:FY2024`).
+Sie möchten eine Regel definieren, um `Winter Sale` als Wert für die **[!UICONTROL Typ]**-Klassifizierung zuzuweisen, wenn der Wert für die Schlüsseldimension „Interne Kampagne“ `Winter` enthält (z. B.: `fb:Winter:FY2024`).
 
 
 >[!BEGINTABS]
 
 >[!TAB Regel]
 
-![Regel - Enthält](assets/rule-contains.png)
+![Regel - enthält](assets/rule-contains.png)
 
 >[!TAB Testergebnisse]
 
-![Regel - Enthält Ergebnisse](assets/rule-contains-test.png)
+![Regel - enthält Ergebnisse](assets/rule-contains-test.png)
 
 >[!ENDTABS]
 
@@ -208,22 +209,22 @@ Legt eine Klassifizierung basierend auf einem bestimmten Wert fest, der mit dem 
 
 #### Erforderliche Eingabe
 
-Geben Sie einen Wert für &quot;**[!UICONTROL &quot;]**. Beispiel: `em:Summer:2025`.
+Geben Sie einen Wert für **[!UICONTROL Übereinstimmungen]** ein. Beispiel: `em:Summer:2025`.
 
 #### Anwendungsfall
 
-Sie möchten eine Regel definieren, um `Email` als Wert für die Klassifizierung **[!UICONTROL Kanal]**, `Summer Sale` als Wert für die Klassifizierung **[!UICONTROL Typ]** und `2025` für die Klassifizierung **[!UICONTROL Jahr]** zuzuweisen. Aber nur, wenn der Wert für die Schlüsseldimension Interne Kampagne `em:Summer:2025` entspricht.
+Sie möchten eine Regel definieren, um `Email` als Wert für die **[!UICONTROL Kanal]**-Klassifizierung, `Summer Sale` als Wert für die **[!UICONTROL Typ]**-Klassifizierung und `2025` für die **[!UICONTROL Jahr]**-Klassifizierung zuzuweisen. Aber nur, wenn der Wert für die Schlüsseldimension „Interne Kampagne“ `em:Summer:2025` entspricht.
 
 
 >[!BEGINTABS]
 
 >[!TAB Regel]
 
-![Regel - stimmt überein](assets/rule-matches.png)
+![Regel - stimmt überein mit](assets/rule-matches.png)
 
 >[!TAB Testergebnisse]
 
-![Regel - stimmt überein](assets/rule-matches-test.png)
+![Regel - stimmt überein mit](assets/rule-matches-test.png)
 
 >[!ENDTABS]
 
@@ -242,7 +243,7 @@ Geben Sie einen Wert für **[!UICONTROL Regulärer Ausdruck]** ein. Beispiel: `^
 
 #### Anwendungsfall
 
-Definieren Sie eine Regel, um den Klassifizierungen **[!UICONTROL Kanal]**, **[!UICONTROL Typ]** und **[!UICONTROL Jahr]** Werte zuzuweisen, indem Sie die `^(.+)\:(.+)\:FY(.+)$` des regulären Ausdrucks anwenden und Übereinstimmungsgruppen (`$1`, `$2` und `$3`) zur Dimension Interner Kampagnenschlüssel verwenden.
+Definieren Sie eine Regel, um den **[!UICONTROL Kanal]**-, **[!UICONTROL Typ]**- und **[!UICONTROL Jahr]**-Klassifizierungen Werte zuzuweisen, indem Sie den regulären Ausdruck `^(.+)\:(.+)\:FY(.+)$` anwenden und Übereinstimmungsgruppen (`$1`, `$2` und `$3`) für die Dimension Interner Kampagnenschlüssel verwenden.
 
 >[!BEGINTABS]
 
@@ -264,7 +265,7 @@ Unten finden Sie eine Referenztabelle mit regulären Ausdrücken.
 
 | Regulärer Ausdruck | Beschreibung |
 |---|---|
-| `(?ms)` | Ordnen Sie den gesamten regulären Ausdruck einer mehrzeiligen Eingabe zu, sodass der `.` Platzhalter allen Zeilenumbruchzeichen entspricht. |
+| `(?ms)` | Gleichen Sie den gesamten regulären Ausdruck mit einer mehrzeiligen Eingabe ab, sodass der Platzhalter `.` mit allen Zeilenumbruchzeichen übereinstimmen kann |
 | `(?i)` | Ordnen Sie den gesamten regulären Ausdruck so zu, dass die Groß-/Kleinschreibung nicht beachtet wird. |
 | `[abc]` | Beliebiges einzelnes Zeichen aus: a, b oder c |
 | `[^abc]` | Beliebiges einzelnes Zeichen, außer: a, b oder c |
@@ -302,11 +303,11 @@ Teilt den Wert der Schlüsseldimension basierend auf einem Token auf eine oder m
 
 #### Erforderliche Eingabe
 
-Geben Sie einen Wert für &quot;**[!UICONTROL &quot;]**. Beispiel: `:`.
+Geben Sie einen Wert für **[!UICONTROL Aufspaltung]** ein. Beispiel: `:`.
 
 #### Anwendungsfall
 
-Sie möchten eine Regel definieren, die die Werte für die Schlüsseldimension Interne Kampagne auf die Klassifizierungen **[!UICONTROL Kanal]**, **[!UICONTROL Typ]** und **[!UICONTROL Jahr]** basierend auf dem `:`**[!UICONTROL Token]** aufteilt.
+Sie möchten eine Regel definieren, die die Werte für die Schlüsseldimension Interne Kampagne auf die Klassifizierungen **[!UICONTROL Kanal]**, **[!UICONTROL Typ]** und **[!UICONTROL Jahr]** aufteilt, basierend auf dem `:` **[!UICONTROL Token]**.
 
 >[!BEGINTABS]
 
@@ -316,7 +317,7 @@ Sie möchten eine Regel definieren, die die Werte für die Schlüsseldimension I
 
 >[!TAB Testergebnisse]
 
-![Regel - Aufspaltung der Testergebnisse](assets/rule-split-test.png)
+![Regel - Testergebnisse aufteilen](assets/rule-split-test.png)
 
 >[!ENDTABS]
 
@@ -327,11 +328,11 @@ Sie möchten eine Regel definieren, die die Werte für die Schlüsseldimension I
 Die letzte Regel bestimmt den Wert für die Klassifizierung, wenn:
 
 * Ein Schlüssel-Dimensionswert wird mehreren Regeln zugeordnet.
-* Der Regelsatz enthält Regeln mit demselben Vorgang **[!UICONTROL Klassifizierung festlegen]**.
+* Der Regelsatz enthält Regeln mit demselben **[!UICONTROL Klassifizierungssatz festlegen]**-Vorgang.
 
 Ordnen Sie den wichtigsten Vorgang **[!UICONTROL Klassifizierung festlegen]** als Teil der letzten Regel in Ihrem Regelsatz ein.
 
-Wenn Sie mehrere Regeln erstellen, die nicht denselben Vorgang **[!UICONTROL Klassifizierung festlegen]** verwenden, spielt die Verarbeitungsreihenfolge keine Rolle.
+Wenn Sie mehrere Regeln erstellen, die nicht denselben **[!UICONTROL Klassifizierungssatz]**-Vorgang teilen, spielt die Verarbeitungsreihenfolge keine Rolle.
 
 
 ### Beispiel
@@ -340,6 +341,6 @@ Sie möchten mithilfe der Suchzeichenfolge als Schlüsseldimension mit der Klass
 
 ![Regelpriorität](assets/rule-priority.png)
 
-* Wenn ein(e) Benutzende(r) nach `Cowboys with Tony Romo` sucht, wird `Team` als &quot;**[!UICONTROL &quot;]**.
-* Wenn ein(e) Benutzende(r) nach `Cowboys vs. Broncos with Tony Romeo` sucht, wird `Player` als &quot;**[!UICONTROL &quot;]**.
-* Wenn ein(e) Benutzende(r) nach `Cowboys vs. Broncos` sucht, wird `Team` als &quot;**[!UICONTROL &quot;]**.
+* Wenn ein(e) Benutzende(r) nach `Cowboys with Tony Romo` sucht, wird `Team` als **[!UICONTROL Typ]** klassifiziert.
+* Wenn ein(e) Benutzende(r) nach `Cowboys vs. Broncos with Tony Romeo` sucht, wird `Player` als **[!UICONTROL Typ]** klassifiziert.
+* Wenn ein(e) Benutzende(r) nach `Cowboys vs. Broncos` sucht, wird `Team` als **[!UICONTROL Typ]** klassifiziert.
