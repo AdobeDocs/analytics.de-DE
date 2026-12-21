@@ -47,7 +47,7 @@ So definieren Sie einen Regelsatz für einen Klassifizierungssatz:
 1. Select **[!UICONTROL Komponenten]** in der oberen Menüleiste von Adobe Analytics und **[!UICONTROL Klassifizierungssätze]** auswählen.
 1. Wählen Sie in **[!UICONTROL Klassifizierungssätze]** die Registerkarte **[!UICONTROL Klassifizierungssätze]** aus.
 1. Wählen Sie im Manager **[!UICONTROL Klassifizierungssätze]** den Klassifizierungssatz aus, für den Sie die Regeln definieren möchten.
-1. Wählen Sie im Dialogfeld **[!UICONTROL Klassifizierungssatz: _Klassifizierungssatzname_]**die Registerkarte **[!UICONTROL Regeln]**aus.
+1. Wählen Sie im Dialogfeld **[!UICONTROL Klassifizierungssatz: _Klassifizierungssatzname_]**&#x200B;die Registerkarte **[!UICONTROL Regeln]**&#x200B;aus.
 
    * Beim erstmaligen Zugriff auf die Schnittstelle **[!UICONTROL Regeln]** oder bei Verwendung des Legacy-Builders wird ein Dialogfeld angezeigt, das Ihnen bei den ersten Schritten hilft. Die Optionen sind:
 
